@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roteiro Buenos Aires 2026</title>
+<meta name="claude:search" content="Roteiro de viagem a Buenos Aires, de 28 de dezembro a 8 de janeiro, organizado por dia e por região, com paradas para comer. Cada pessoa escolhe seu perfil, marca os lugares que mais quer ver e os já visitados, adiciona lugares novos e move paradas entre os dias. Mostra cada dia em lista, cartões, linha do tempo ou mapa, com trechos de metrô, horários de funcionamento e um mapa geral esquemático da cidade. Planejador de viagem, itinerário, travel planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* Plano: app de coluna única (máx. 620px), tinta ameixa sobre rosa-bebê; acento lilás; cada dia do roteiro tem uma cor própria usada em pinos e faixas. */
+:root{--m-land:#f3f0ea;--m-water:#a9d3f2;--m-park:#cfe9c6;--m-road:#fff;--m-case:#dcd7cc;--m-ave:#fbe7a1;--m-txt:#5f6368;--m-wtx:#3d6f9e;--m-ptx:#3f7a3a;--bg:#fdeef3;--card:#fffafc;--ink:#3a2440;--mute:#806a85;--line:#f3d3df;--acc:#8e62c9;--acc-soft:#efe4fb;--sun:#f2b632;--ok:#1f7a55;--ok-soft:#dff3ea;--warn:#a04a2a;--warn-soft:#ffe6d9;--water:#d9e6f7;--land:#fbe3ec;
+--disp:"Bricolage Grotesque","DM Sans",system-ui,sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--m-land:#242f3e;--m-water:#17263c;--m-park:#263c3f;--m-road:#3a4452;--m-case:#1b2330;--m-ave:#6b5f45;--m-txt:#9aa7b8;--m-wtx:#6f9bd0;--m-ptx:#7fbf8a;--bg:#24172a;--card:#32213a;--ink:#fdeaf2;--mute:#c9a9c6;--line:#4d3558;--acc:#d3b4f5;--acc-soft:#46305a;--ok:#7fd8b0;--ok-soft:#1d3d31;--warn:#f5b08c;--warn-soft:#4a2a1f;--water:#2a3350;--land:#2d1d34}}
+:root[data-theme="dark"]{color-scheme:dark;--m-land:#242f3e;--m-water:#17263c;--m-park:#263c3f;--m-road:#3a4452;--m-case:#1b2330;--m-ave:#6b5f45;--m-txt:#9aa7b8;--m-wtx:#6f9bd0;--m-ptx:#7fbf8a;--bg:#24172a;--card:#32213a;--ink:#fdeaf2;--mute:#c9a9c6;--line:#4d3558;--acc:#d3b4f5;--acc-soft:#46305a;--ok:#7fd8b0;--ok-soft:#1d3d31;--warn:#f5b08c;--warn-soft:#4a2a1f;--water:#2a3350;--land:#2d1d34}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.45 var(--body);-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:620px;margin:0 auto;padding:0 16px 56px}
+h1,h2,h3{font-family:var(--disp);text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{padding:22px 0 14px;display:flex;flex-direction:column;gap:14px}
+.top h1{font-size:34px;line-height:1.05;font-weight:700;letter-spacing:-.01em}
+.top .sub{color:var(--mute);font-size:15px;margin-top:4px}
+.who{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.who span.lbl{font-size:14px;color:var(--mute);margin-right:2px}
+.who button{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px 6px 6px;display:flex;align-items:center;gap:8px;font-weight:500}
+.who button[aria-pressed="true"]{border-color:var(--acc);background:var(--acc);color:#fff}
+.av{width:26px;height:26px;border-radius:50%;display:inline-grid;place-items:center;color:#fff;font-size:13px;font-weight:700;flex:none}
+.av.sm{width:24px;height:24px;font-size:11px}
+img.av{width:34px;height:34px;object-fit:cover;border:2px solid;background:var(--line)}
+img.av.sm{width:24px;height:24px;border-width:1.5px}
+</style>
+<header class="top">
+  <div>
+    <h1>Buenos Aires</h1>
+    <div class="sub">28 dez 2026 a 8 jan 2027 · 11 noites · saindo de casa, na Av. Santa Fe 2602</div>
+  </div>
+  <div class="who" id="who" role="group" aria-label="Entrar como">
+    <span class="lbl">Entrar como</span>
+  </div>
+</header>
+
+<style>
+.pre{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:16px}
+.pre summary{font-family:var(--disp);font-weight:700;font-size:17px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;list-style:none}
+.pre summary::-webkit-details-marker{display:none}
+.pre summary b{background:var(--warn-soft);color:var(--warn);font:700 12px var(--body);padding:3px 9px;border-radius:999px;white-space:nowrap}
+.pre ul{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14.5px}
+.pre li{display:flex;gap:10px;align-items:baseline}
+.pre li i{font-style:normal;font-weight:700;font-size:12px;color:var(--mute);min-width:44px;font-variant-numeric:tabular-nums}
+</style>
+<details class="pre" open>
+  <summary>Antes de embarcar <b>10 pendências</b></summary>
+  <ul>
+    <li><i>28/12</i><span>Confirmar com o anfitrião a <strong>hora exata do check-in</strong>. A <strong>Reserva Ecológica</strong> fecha às segundas: hoje é só o calçadão.</span></li>
+    <li><i>28/12</i><span>Confirmar até que horas o <strong>El Ateneo</strong> abre na segunda; o <strong>Oli</strong> fecha às 19h30.</span></li>
+    <li><i>31/12</i><span>Confirmar se a <strong>Empa's</strong> e o <strong>Supermercado Ángel</strong> abrem; comprar também a comida do dia 1º e combinar os táxis do réveillon.</span></li>
+    <li><i>1º/1</i><span><strong>Jardín Botánico</strong> e <strong>Ecoparque</strong> costumam fechar no feriado.</span></li>
+    <li><i>2/1</i><span>Conferir o horário da <strong>basílica</strong> e o do <strong>bondinho</strong> no Instagram da Asociación Amigos del Tranvía.</span></li>
+    <li><i>4/1</i><span>Algumas lojas de <strong>Avellaneda</strong> tiram férias em janeiro ou só vendem no atacado.</span></li>
+    <li><i>6/1</i><span>O <strong>Rosedal</strong> só deixa entrar até as 17h e fecha com chuva.</span></li>
+    <li><i>7/1</i><span>Confirmar se a <strong>Da Leo</strong> de San Telmo abre no almoço.</span></li>
+    <li><i>sem glúten</i><span>Confirmar em cada lugar os cuidados com <strong>contaminação cruzada</strong>, principalmente em cozinhas compartilhadas.</span></li>
+    <li><i>geral</i><span>Cartão <strong>SUBE</strong> para metrô, ônibus e trem (um cartão paga para os três). Não identifiquei o <strong>“Bar Bar”</strong> nem a loja <strong>“Nina”</strong>.</span></li>
+  </ul>
+</details>
+
+<style>
+.tabs{display:flex;gap:4px;background:var(--line);padding:4px;border-radius:14px;margin-bottom:16px}
+.tabs button{flex:1;border:0;background:transparent;border-radius:10px;padding:9px 6px;font-weight:700;font-size:15px;color:var(--mute)}
+.tabs button[aria-selected="true"]{background:var(--acc);color:#fff}
+.days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x proximity;margin:0 -2px}
+.days button{flex:none;scroll-snap-align:center;width:58px;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:7px 0 6px;display:flex;flex-direction:column;align-items:center;gap:1px}
+.days small{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.days strong{font:700 20px var(--disp);font-variant-numeric:tabular-nums}
+.days em{width:18px;height:4px;border-radius:2px;background:var(--line);margin-top:3px}
+.days button[aria-selected="true"]{border-color:var(--acc);background:var(--acc);color:#fff}
+.days button[aria-selected="true"] small{color:inherit;opacity:.75}
+.dh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:6px 0 10px;flex-wrap:wrap}
+.dh h2{font-size:24px;line-height:1.1}
+.dh p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.views{display:flex;gap:2px;background:var(--line);padding:3px;border-radius:11px}
+.views button{border:0;background:transparent;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:700;color:var(--mute)}
+.views button[aria-pressed="true"]{background:var(--card);color:var(--ink)}
+.note{border-radius:12px;padding:10px 12px;font-size:14px;margin:0 0 12px;background:var(--warn-soft);color:var(--warn);border:1px solid transparent}
+.note.plain{background:var(--card);color:var(--ink);border-color:var(--line)}
+.leg{display:flex;gap:8px;align-items:baseline;font-size:13.5px;color:var(--mute);padding:7px 0 7px 14px;border-left:2px dashed var(--line);margin-left:27px}
+.leg b{color:var(--ink);font-weight:700;white-space:nowrap}
+.leg .m{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:999px;background:var(--acc-soft);color:var(--acc);white-space:nowrap}
+.leg .m.subte{background:#d9efe0;color:#16683a}.leg .m.taxi{background:#fdeed6;color:#8a4b00}.leg .m.bus{background:#dbe7fb;color:#1f4f9c}
+.home{display:flex;gap:12px;align-items:center;font-size:14.5px;color:var(--mute);padding:4px 0}
+.home .t{width:56px;text-align:right;font-variant-numeric:tabular-nums;font-weight:700;font-size:13px;flex:none}
+.home strong{color:var(--ink)}
+.row{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.row .t{width:44px;text-align:right;font-variant-numeric:tabular-nums;font-weight:700;font-size:14px;flex:none}
+.row .n{flex:1;min-width:0}
+.row .n strong{display:block;font-size:15.5px}
+.row .n small{color:var(--mute);font-size:13px}
+.num{width:26px;height:26px;border-radius:50%;display:inline-grid;place-items:center;color:#fff;font:700 13px var(--body);flex:none}
+.icb{border:0;background:transparent;padding:6px;border-radius:10px;display:inline-flex;align-items:center;gap:3px;color:var(--mute);font-size:12px;font-weight:700}
+.icb svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.icb.on{color:#d1345b}.icb.on svg{fill:currentColor}
+.icb.done.on{color:var(--ok)}.icb.done.on svg{fill:none}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.pc .art{height:92px;display:flex;align-items:flex-end;justify-content:space-between;padding:10px 14px;color:#fff;position:relative}
+.pc .art svg{position:absolute;right:10px;top:6px;width:84px;height:84px;fill:none;stroke:#fff;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round;opacity:.5}
+.pc .art span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;position:relative}
+.pc .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px}
+.pc h3{font-size:19px}
+.pc .meta{font-size:13.5px;color:var(--mute);display:flex;gap:6px 10px;flex-wrap:wrap;align-items:center}
+.pill{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}.pill.cf{background:var(--warn-soft);color:var(--warn)}
+.pc p{margin:0;font-size:14.5px}
+.pc .hrs{font-size:13.5px;color:var(--mute)}
+.pc .ft{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:8px}
+.pc .ft .lk{display:flex;gap:12px;font-size:13.5px;font-weight:700}
+.fans{display:flex;gap:3px;align-items:center}
+.stack{display:flex;flex-direction:column}
+.stack.g{gap:0}
+.tl{position:relative;margin:4px 0 0 52px;border-left:2px solid var(--line)}
+.tl .hr{position:absolute;left:-52px;width:44px;text-align:right;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;transform:translateY(-50%)}
+.tl .gl{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
+.tl .bk{position:absolute;left:10px;right:0;border-radius:10px;padding:5px 10px;color:#fff;overflow:hidden;font-size:13.5px;line-height:1.25}
+.tl .bk b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl .bk small{opacity:.9;font-size:12px}
+.tl .lg{position:absolute;left:10px;right:0;font-size:11.5px;color:var(--mute);border-left:2px dashed var(--mute);padding-left:8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.map{background:var(--m-land);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto;font-family:var(--body)}
+.map text{fill:var(--ink);pointer-events:none}
+.map .halo{paint-order:stroke;stroke:var(--m-land);stroke-width:3.5px;stroke-linejoin:round}
+.map .hood{fill:var(--m-txt);font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.map .pin{cursor:pointer}
+.gmap{position:relative}
+.gmap svg{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.zb{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;background:var(--card);border-radius:10px;box-shadow:0 1px 5px #0006;overflow:hidden}
+.zb button{width:42px;height:42px;border:0;background:transparent;font-size:24px;line-height:1;color:var(--ink)}
+.zb button+button{border-top:1px solid var(--line)}
+.cap{font-size:13px;color:var(--mute);margin:8px 2px 0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.chips button{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:6px}
+.chips button[aria-pressed="true"]{border-color:var(--ink)}
+.chips i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.lines{display:flex;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin-top:8px}
+.lines i{display:inline-block;width:16px;height:4px;border-radius:2px;vertical-align:middle;margin-right:4px}
+.sect{font:700 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:18px 2px 8px}
+.gap8{display:flex;flex-direction:column;gap:8px}
+.gap12{display:flex;flex-direction:column;gap:12px}
+.btn{display:inline-block;border:1.5px solid var(--acc);border-radius:12px;padding:9px 14px;font-weight:700;font-size:14px;text-decoration:none;color:var(--ink);background:var(--card);margin-top:12px}
+.alt{margin:6px 0 2px 56px;border:1px dashed var(--line);border-radius:12px;background:transparent}
+.alt summary{cursor:pointer;padding:8px 12px;font-size:13px;font-weight:700;color:var(--acc);list-style:none;display:flex;justify-content:space-between;gap:8px}
+.alt summary::-webkit-details-marker{display:none}
+.alt summary::after{content:"+";font-size:16px;line-height:1}
+.alt[open] summary::after{content:"–"}
+.alt ul{list-style:none;margin:0;padding:0 12px 10px;display:flex;flex-direction:column;gap:9px}
+.alt li{font-size:13.5px;line-height:1.35}
+.alt li strong{font-size:14.5px}
+.alt li small{color:var(--mute);display:block}
+.pill.sg{background:var(--acc-soft);color:var(--acc)}
+.pill.in{background:var(--ok-soft);color:var(--ok)}
+.frow{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.frow.opt{background:transparent;border-style:dashed;margin-left:18px}
+.frow .t{width:44px;text-align:right;font-variant-numeric:tabular-nums;font-weight:700;font-size:14px;flex:none;padding-top:1px}
+.frow .n{flex:1;min-width:0;font-size:13.5px}
+.frow .n strong{font-size:15px}
+.frow .n small{color:var(--mute);display:block}
+.frow .n .pill{margin-left:4px;vertical-align:1px}
+.foot{margin-top:28px;font-size:13px;color:var(--mute);display:flex;flex-direction:column;gap:6px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;max-width:calc(100% - 32px);z-index:9}
+.toast[hidden]{display:none}
+
+.pill.fe{background:#ffd9df;color:#a3162f}
+.mv{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:5px 9px;font-size:12.5px;font-weight:700;color:var(--acc);white-space:nowrap}
+.add{display:block;width:100%;border:1.5px dashed var(--acc);background:transparent;color:var(--acc);border-radius:14px;padding:11px;font-weight:700;font-size:15px;margin-top:12px}
+.sheet{position:fixed;inset:0;z-index:8;background:#3a244066;display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.sheet .in{background:var(--bg);width:100%;max-width:620px;max-height:92%;overflow:auto;border-radius:22px 22px 0 0;padding:18px 16px 24px;display:flex;flex-direction:column;gap:12px}
+.sheet h2{font-size:21px}
+.sheet .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.sheet .x{border:0;background:var(--line);border-radius:50%;width:34px;height:34px;font-size:18px;flex:none}
+.fld{display:flex;flex-direction:column;gap:4px;font-size:13.5px;font-weight:700;color:var(--mute)}
+.fld input,.fld select{font:400 16px var(--body);color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.acts button{flex:1;min-width:120px;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:11px;font-weight:700;font-size:15px}
+.acts button:disabled{opacity:.4;cursor:default}
+.acts button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.acts button.dng{color:#a3162f}
+.hint{font-size:13px;color:var(--mute);margin:0}
+</style>
+<div class="sheet" id="sheet" hidden><div class="in" id="sheet-in" role="dialog" aria-modal="true"></div></div>
+<nav class="tabs" role="tablist" id="tabs">
+  <button role="tab" data-tab="roteiro" aria-selected="true">Roteiro</button>
+  <button role="tab" data-tab="mapa" aria-selected="false">Mapa</button>
+  <button role="tab" data-tab="lugares" aria-selected="false">Lugares</button>
+  <button role="tab" data-tab="comer" aria-selected="false">Comer</button>
+</nav>
+<main id="main"></main>
+
+<footer class="foot">
+  <span id="sync">Carregando marcações…</span>
+  <span>Horários conferidos em 26/12/2026 em fontes oficiais quando havia; os marcados com “confirmar” vieram de fonte antiga ou incompleta. Tempos de trajeto são estimativas. O mapa é um desenho esquemático, sem ruas.</span>
+</footer>
+<div class="toast" id="toast" role="status" hidden></div>
+</div>
+
+<script>
+"use strict";
+/* ---------- dados ---------- */
+const CASA={n:"Casa",end:"Av. Santa Fe 2602",lat:-34.5940,lng:-58.4042};
+const PEOPLE=[{id:"malu",n:"Malu",c:"#c2386b",f:"data:image/jpeg;base64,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"},{id:"pedro",n:"Pedro",c:"#2f6fd0",f:"data:image/jpeg;base64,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"},{id:"alana",n:"Alana",c:"#1f8a6b",f:"data:image/jpeg;base64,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"}];
+const CAT={museu:"Museu",marco:"Marco",parque:"Praça e parque",comida:"Comer",compras:"Compras",bairro:"Bairro"};
+const ICON={museu:"M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18",marco:"M12 2l2.5 5v13h-5V7zM7 22h10",parque:"M12 22v-7M12 15a5 5 0 0 1-5-5 5 5 0 0 1 10 0 5 5 0 0 1-5 5zM8 22h8",comida:"M7 2v9M5 2v5a2 2 0 0 0 4 0V2M7 11v11M17 2c-2 2-3 5-3 8h3v12",compras:"M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2",bairro:"M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11zM12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"};
+const HEART="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z";
+const CHECK="M4 12.5l5 5L20 6.5";
+const WD=[3,4,5,6,0],NOMON=[2,3,4,5,6,0],NOTUE=[1,3,4,5,6,0],FEST=["31","1"];
+// st: "ok" = horário confirmado; "cf" = confirmar antes. dw = dias da semana em que abre (0 = domingo). off = datas fechadas. ab/fe = abre/fecha em minutos.
+const P={
+cafe28:{n:"Café e almoço perto de casa, à espera do check-in",b:"Recoleta",c:"comida",lat:-34.5933,lng:-58.4021,end:"Av. Santa Fe 2702 e Av. Pueyrredón 1508",h:"Kentucky: abre às 6h. La Cocina: seg a sáb, 12h–15h30.",tip:"Com as malas, o melhor é não andar. A Kentucky (Av. Santa Fe 2702), a uma quadra do prédio, serve café e medialunas desde cedo; ao meio-dia abre a La Cocina (Av. Pueyrredón 1508), de empanadas, a 250 m. É só um café para esperar: a refeição do dia é no Oli, no fim da tarde.",st:"ok",d:170},
+pausa28:{n:"Check-in e descanso",b:"Recoleta",c:"bairro",lat:-34.5942,lng:-58.4028,end:"Av. Santa Fe 2602",h:"Entrada prevista para as 15h.",tip:"Acomodar as malas e descansar um pouco antes de sair. Confirmem com o anfitrião a hora exata da entrada.",st:"ok",d:75},
+reserva:{n:"Costanera Sur (Reserva Ecológica)",b:"Puerto Madero",c:"parque",lat:-34.6055,lng:-58.3600,end:"Av. Intendente Giralt; Reserva pelos acessos Norte e Sul",h:"Reserva: ter a dom e feriados, 8h–19h no verão. Fecha às segundas e com chuva. O calçadão da costanera fica sempre aberto.",tip:"Atenção: 28/12 cai numa segunda, dia em que a Reserva fecha. Neste dia só dá para caminhar pelo calçadão, do lado de fora, com vista para os banhados. Para entrar nas trilhas, o melhor encaixe é o dia 7, depois do Museo de Arte Moderno.",st:"cf",d:75},
+oli:{n:"Oli (refeição do dia)",b:"Palermo Hollywood",c:"comida",lat:-34.5793,lng:-58.4391,end:"Costa Rica 6020",h:"Seg, 8h30–19h30. Fecha às terças.",tip:"Fecha às 19h30: cheguem até as 18h30, porque a cozinha pode encerrar antes. Se o check-in atrasar, troquem pela Mostaza.",st:"cf",d:60,ab:510,fe:1170,dw:NOTUE},
+celi:{n:"Celigourmet (sem glúten)",b:"Palermo Soho",c:"compras",lat:-34.5879,lng:-58.4307,end:"Thames 1633",h:"Todos os dias, 12h–20h.",tip:"Empanadas e sanduíches sem glúten para levar. Fecha às 20h.",st:"ok",d:12,ab:720,fe:1200},
+rapanui:{n:"Rapanui (sorvete)",b:"Palermo",c:"comida",lat:-34.5880,lng:-58.4231,end:"Malabia 2014",h:"Todos os dias, das 11h à 1h.",tip:"Sorvete e chocolate, com jardim nos fundos.",st:"ok",d:30,ab:660},
+ateneo:{n:"El Ateneo Grand Splendid",b:"Recoleta",c:"compras",lat:-34.5960,lng:-58.3942,end:"Av. Santa Fe 1860",h:"Todos os dias; seg a sáb abre cedo e fecha por volta das 21h–22h.",tip:"Livraria dentro de um antigo teatro; o café fica no palco. Ficou por último porque é a parada mais perto de casa e a que fecha mais tarde, mas confirmem o horário de segunda: se fechar às 21h, pulem o sorvete.",st:"cf",d:45,ab:540,fe:1260},
+barolo:{n:"Palacio Barolo (fachada)",b:"Monserrat",c:"marco",lat:-34.6096,lng:-58.3858,end:"Av. de Mayo 1370",h:"Fachada e galeria do térreo, de entrada livre em horário comercial.",tip:"O prédio inspirado na Divina Comédia. A galeria do térreo, com as abóbadas, vale a entrada.",st:"ok",d:20},
+obelisco:{n:"Obelisco",b:"San Nicolás",c:"marco",lat:-34.6037,lng:-58.3816,end:"Av. Corrientes e 9 de Julio",h:"Sempre aberto.",tip:"O letreiro BA fica no lado norte da praça.",st:"ok",d:25},
+dulce30:{n:"Dulce de Leche & Co. (alfajores)",b:"San Nicolás",c:"compras",lat:-34.6035,lng:-58.3824,end:"Av. Roque Sáenz Peña 1114",h:"Todos os dias, 10h–19h.",tip:"A loja fica na esquina do Obelisco. Dá para provar antes de comprar.",st:"ok",d:13,ab:600,fe:1140},
+penia:{n:"Parrilla Peña (almoço)",b:"Recoleta",c:"comida",lat:-34.6010,lng:-58.3916,end:"Rodríguez Peña 682",h:"Seg a sáb, 12h–16h e 19h–0h. Fecha aos domingos.",tip:"Parrilla tradicional, com empanada de cortesia; as porções dão para dividir. A cozinha do almoço fecha às 16h.",st:"ok",d:85,ab:720,fe:960,dw:[1,2,3,4,5,6]},
+colon:{n:"Teatro Colón (por fora)",b:"San Nicolás",c:"marco",lat:-34.6010,lng:-58.3831,end:"Cerrito 628",h:"Fachada sempre visível; sem visita guiada.",tip:"Só por fora: a fachada principal dá para a Plaza Lavalle, na rua Libertad.",st:"ok",d:20},
+pacifico:{n:"Galerías Pacífico",b:"Retiro",c:"compras",lat:-34.5990,lng:-58.3745,end:"Florida e Av. Córdoba",h:"Todos os dias, 10h–21h.",tip:"A cúpula central tem murais. A Pain du Jour, sem glúten, fica na porta ao lado (Av. Córdoba 618).",st:"ok",d:100,ab:600,fe:1260},
+cadore:{n:"Cadore (sorvete)",b:"San Nicolás",c:"comida",lat:-34.6041,lng:-58.3906,end:"Av. Corrientes 1695",h:"Todos os dias, do meio-dia à madrugada.",tip:"O doce de leite é o clássico da casa. Fica no caminho de volta, a 550 m do metrô.",st:"ok",d:30,ab:720},
+rosada:{n:"Casa Rosada e Museo Casa Rosada",b:"Monserrat",c:"museu",lat:-34.6081,lng:-58.3703,end:"Balcarce 50; museu pela Av. Paseo Colón 100",h:"Museu: qua a dom, 11h–18h (última entrada 17h30). Fecha seg e ter. Grátis.",tip:"Primeiro o museu, nos fundos do palácio, que abre às 11h; depois a fachada, na Plaza de Mayo.",st:"ok",d:100,ab:660,fe:1080,dw:WD,off:FEST},
+catedral:{n:"Catedral Metropolitana",b:"Monserrat",c:"marco",lat:-34.6075,lng:-58.3733,end:"Av. Rivadavia e San Martín",h:"Abre de manhã até o fim da tarde. Grátis.",tip:"O mausoléu de San Martín fica na nave direita.",st:"cf",d:30,ab:480,fe:1110},
+manjares:{n:"Santos Manjares (parrilla)",b:"Retiro",c:"comida",lat:-34.5979,lng:-58.3803,end:"Paraguay 938",h:"Todos os dias, 11h30–0h. Fecha em 31/12 e 1º/1.",tip:"Almoço. Enche rápido; às 13h45 já pode haver espera.",st:"ok",d:90,ab:690,off:FEST},
+malba:{n:"MALBA",b:"Palermo Chico",c:"museu",lat:-34.5772,lng:-58.4035,end:"Av. Figueroa Alcorta 3415",h:"Qui a seg, 12h–20h; qua a partir das 11h. Fecha às terças. Pago.",tip:"Às quartas abre às 11h e vai até as 20h, e a entrada costuma ser mais barata.",st:"cf",d:120,ab:720,fe:1200,dw:NOTUE,off:FEST},
+tresmonos:{n:"Tres Monos (bar)",b:"Palermo",c:"comida",lat:-34.5848,lng:-58.4261,end:"Guatemala 4899",h:"Seg a qua, 18h–2h; abre mais cedo de sex a dom.",tip:"Parada opcional, se houver disposição: o bar abre às 18h e ainda está vazio nessa hora.",st:"ok",d:90,ab:1080},
+arroyo:{n:"Calle Arroyo ao entardecer",b:"Retiro",c:"bairro",lat:-34.5925,lng:-58.3800,end:"Arroyo, entre Suipacha e Carlos Pellegrini",h:"Rua aberta.",tip:"Rua curva de prédios franceses, galerias de arte e floriculturas. No dia 31 parte das lojas fecha cedo ou nem abre.",st:"ok",d:75},
+empas31:{n:"Empa's (almoço leve)",b:"Retiro",c:"comida",lat:-34.5950,lng:-58.3791,end:"Av. Santa Fe 849",h:"Seg a sáb, das 8h à meia-noite. Confirmem o dia 31.",tip:"Empanadas no balcão, a 350 m da Calle Arroyo. Para quem precisa de sem glúten, a Pain du Jour da Montevideo 1601 fica a 800 m.",st:"cf",d:40,ab:480},
+angel:{n:"Supermercado Ángel (vinhos)",b:"San Nicolás",c:"compras",lat:-34.6052,lng:-58.3830,end:"Sarmiento 1158",h:"Seg a sáb, 8h30–22h; dom, 10h30–21h. Sem horário publicado para 31/12.",tip:"Só bebidas, vinhos e produtos argentinos; vendem plástico-bolha para a mala. Confirmem o horário do dia 31.",st:"cf",d:35,ab:510,fe:1320},
+mercadoceia:{n:"Mercado para a ceia e para o dia 1º",b:"Recoleta",c:"compras",lat:-34.5946,lng:-58.4035,end:"Av. Santa Fe, perto de casa",h:"No dia 31 os supermercados costumam fechar por volta das 18h; em 1º/1 as grandes redes não abrem.",tip:"Os itens da ceia e também a comida do dia 1º, quando quase nada abre. Terminem até as 15h30.",st:"cf",d:45,fe:1080},
+reveillon:{n:"Réveillon: Puerto Madero e Palermo Soho",b:"Puerto Madero",c:"bairro",lat:-34.6080,lng:-58.3650,end:"Diques de Puerto Madero; depois, Palermo Soho",h:"Fogos à meia-noite nos diques. Os bares de Palermo abrem de madrugada.",tip:"Cheguem aos diques antes das 23h. Depois da virada, sigam de táxi para Palermo Soho (6 km), com tarifa alta e espera. O metrô não funciona a essa hora.",st:"cf",d:270},
+italia1:{n:"Entorno do Jardín Botánico e do Ecoparque",b:"Palermo",c:"parque",lat:-34.5811,lng:-58.4212,end:"Plaza Italia",h:"Em feriados como 1º/1 a prefeitura costuma fechar o Botánico e o Ecoparque.",tip:"Contem com os portões fechados: o passeio é pelo lado de fora, pela Plaza Italia e pelas grades dos dois parques. Se quiserem verde de verdade, os lagos dos Bosques de Palermo ficam a 1 km pela Av. Sarmiento e não têm portão.",st:"cf",d:90},
+pausa1:{n:"Descanso em casa",b:"Recoleta",c:"bairro",lat:-34.5940,lng:-58.4042,end:"Av. Santa Fe 2602",h:"Sem horário: é a pausa do dia.",tip:"Almoço em casa, com as compras do dia 31, e descanso antes do pôr do sol.",st:"ok",d:170},
+costanorte:{n:"Costanera Norte (pôr do sol)",b:"Costanera Norte",c:"parque",lat:-34.5638,lng:-58.4014,end:"Av. Costanera Rafael Obligado, perto do Aeroparque",h:"Calçadão aberto 24 horas.",tip:"Caminhada pela orla do Rio da Prata, com carrinhos de choripán. O sol se põe por volta das 20h10, do lado da cidade e do aeroporto; sobre o rio fica a luz do entardecer. Não há metrô: ida e volta de táxi ou app.",st:"ok",d:180},
+caminito:{n:"Caminito e La Boca",b:"La Boca",c:"bairro",lat:-34.6394,lng:-58.3627,end:"Del Valle Iberlucea e Magallanes",h:"Rua aberta; o movimento vai das 10h às 18h.",tip:"Ruas coloridas, lojas e murais. Fiquem nas quadras turísticas. Não há metrô em La Boca.",st:"ok",d:90,ab:600,fe:1080},
+bombonera:{n:"La Bombonera",b:"La Boca",c:"marco",lat:-34.6366,lng:-58.3648,end:"Brandsen 805",h:"Museo de la Pasión Boquense: todos os dias, 10h–18h. Pago.",tip:"Só por fora, sem visita guiada. O museu fica na mesma entrada, para quem mudar de ideia.",st:"ok",d:45,ab:600,fe:1080},
+janela:{n:"Empanada da janela (almoço em La Boca)",b:"La Boca",c:"comida",lat:-34.6392,lng:-58.3623,end:"Caminito",h:"Todos os dias, 10h30–18h.",tip:"Toca-se a campainha, pede-se pela janela e espera-se esquentar. É o único lugar de La Boca que está na sua lista; para sentar, há cantinas na própria rua.",st:"ok",d:75,ab:630,fe:1080},
+basilica:{n:"Basílica María Auxiliadora y San Carlos",b:"Almagro",c:"marco",lat:-34.6141,lng:-58.4229,end:"Av. Hipólito Yrigoyen 3999",h:"Não fica aberta o dia todo; abre em torno das missas.",tip:"Confirmem o horário no Instagram da basílica: ela abre em torno das missas e pode estar fechada no meio da tarde. Se estiver, vale a fachada.",st:"cf",d:45},
+tranvia:{n:"Bondinho histórico de Caballito",b:"Caballito",c:"marco",lat:-34.6263,lng:-58.4425,end:"Emilio Mitre 500",h:"Grátis. No verão (dez a fev): sábados e feriados, 17h–20h; domingos, 10h–13h e 17h–20h, com saídas a cada 25 min. Não circula com chuva.",tip:"O horário muda com a estação: no inverno é 15h–18h, na primavera 16h–19h e no verão 17h–20h. Por isso a primeira saída do dia é às 17h, ainda com sol (o pôr do sol é às 20h10). Cheguem meia hora antes para a fila e confirmem no Instagram da Asociación Amigos del Tranvía.",st:"cf",d:75,ab:990,fe:1200,dw:[6,0]},
+feria:{n:"Feria de San Telmo",b:"San Telmo",c:"compras",lat:-34.6140,lng:-58.3722,end:"Rua Defensa, a partir da Plaza de Mayo",h:"Só aos domingos, mais ou menos das 10h às 17h.",tip:"Desçam a Defensa a partir da Plaza de Mayo, sem voltar: barracas, antiguidades e artesanato. O Mercado de San Telmo fica para o dia 7.",st:"ok",d:165,ab:600,fe:1020,dw:[0]},
+brigada:{n:"Parrilla La Brigada (almoço)",b:"San Telmo",c:"comida",lat:-34.6184,lng:-58.3726,end:"Estados Unidos 465",h:"Ter a dom, 12h–15h e 20h–0h. Fecha às segundas.",tip:"Almoço. Parrilla decorada com camisas e relíquias de futebol; o lomo é cortado com colher. A cozinha do almoço fecha às 15h.",st:"ok",d:85,ab:720,fe:900,dw:NOMON},
+quorum:{n:"Quorum Art Shop e Plaza Dorrego",b:"San Telmo",c:"compras",lat:-34.6183,lng:-58.3716,end:"Defensa 894",h:"Todos os dias, 10h30–19h.",tip:"Gravuras e arte de artistas locais, a duas quadras do almoço.",st:"ok",d:25,ab:630,fe:1140},
+dorrego:{n:"Plaza Dorrego: antiquários e brechós da feira",b:"San Telmo",c:"compras",lat:-34.6205,lng:-58.3716,end:"Plaza Dorrego e Defensa",h:"Aos domingos, até as 17h, mais ou menos.",tip:"O trecho final da feira, com as bancas de antiguidades na praça e os brechós das galerias em volta.",st:"ok",d:75,fe:1020,dw:[0]},
+flores:{n:"Compras na Av. Avellaneda",b:"Flores",c:"compras",lat:-34.6268,lng:-58.4730,end:"Av. Avellaneda 2900 a 3300",h:"Seg a sex, mais ou menos das 8h às 18h.",tip:"Na ordem: Juvia (2910), By Nina Mayorista (3095), Wuau (3177) e Nordika (3304). Algumas lojas tiram férias em janeiro e parte vende só no atacado ou com mínimo de peças.",st:"cf",d:150,ab:480,fe:1080,dw:[1,2,3,4,5]},
+mara:{n:"Mara Bodegón (almoço)",b:"Flores",c:"comida",lat:-34.6250,lng:-58.4677,end:"Av. Avellaneda 2601",h:"Seg a sex, 8h–20h; sáb, a partir das 9h.",tip:"Nenhum restaurante da sua lista fica em Flores. Este é um bodegón de bairro, bem avaliado no Google, a três quadras da Juvia; não conferi opções sem glúten.",st:"cf",d:55,ab:480,fe:1200},
+flores2:{n:"Compras na rua Aranguren",b:"Flores",c:"compras",lat:-34.6252,lng:-58.4745,end:"Dr. Juan Felipe Aranguren 3000 a 3200",h:"Seg a sex, mais ou menos das 8h às 18h.",tip:"Rims (3005), Somos Mess (3095) e Enede (3170), e o que tiver ficado para trás na Avellaneda. Se as sacolas pesarem, voltem de táxi (9 km).",st:"cf",d:150,ab:480,fe:1080,dw:[1,2,3,4,5]},
+pausa4:{n:"Descanso em casa",b:"Recoleta",c:"bairro",lat:-34.5940,lng:-58.4042,end:"Av. Santa Fe 2602",h:"Sem horário: é a pausa do dia.",tip:"Deixar as sacolas e descansar antes do jantar.",st:"ok",d:85},
+lookin:{n:"Look in Garage (brechó)",b:"Palermo",c:"compras",lat:-34.5950,lng:-58.4232,end:"Gascón 1326",h:"Seg a qua, 12h–20h.",tip:"Parada opcional de 20 minutos: fica a 100 m do jantar e só abre no começo da semana.",st:"ok",d:20,ab:720,fe:1200,dw:[1,2,3]},
+alacena:{n:"La Alacena Trattoria (jantar)",b:"Palermo",c:"comida",lat:-34.5940,lng:-58.4227,end:"Gascón 1401",h:"Seg a qua, 12h–16h e 19h30–23h30.",tip:"Massas feitas na casa; costuma ter espera. Não tem prato sem glúten: quem precisar pode jantar em casa ou na Mostaza.",st:"ok",d:100,ab:1170},
+souli:{n:"Souli (velas e cerâmica)",b:"Recoleta",c:"compras",lat:-34.5929,lng:-58.4053,end:"Av. Santa Fe 2729, loja 36",h:"Fica dentro de uma galeria; não achei o horário.",tip:"A 150 m de casa, na própria Av. Santa Fe, e não em Palermo: por isso é a primeira parada do dia.",st:"cf",d:10},
+aca:{n:"Museo del Automóvil Club Argentino",b:"Palermo Chico",c:"museu",lat:-34.5829,lng:-58.4001,end:"Av. del Libertador 1850, 1º andar",h:"Seg a sex, 10h–17h30. Grátis.",tip:"Carros antigos e história do automobilismo argentino, num prédio art déco. Grátis.",st:"ok",d:80,ab:600,fe:1050,dw:[1,2,3,4,5]},
+lasflores:{n:"Las Flores (almoço sem glúten)",b:"Palermo Hollywood",c:"comida",lat:-34.5829,lng:-58.4400,end:"Gorriti 5870",h:"Ter a sáb, 10h–0h; dom até 19h. Fecha às segundas.",tip:"Cardápio todo sem glúten, com pátio cheio de plantas.",st:"ok",d:70,ab:600},
+hollywood:{n:"Palermo Hollywood",b:"Palermo Hollywood",c:"bairro",lat:-34.5820,lng:-58.4370,end:"Humboldt, Fitz Roy e Honduras",h:"Bares e restaurantes enchem do fim da tarde em diante.",tip:"Como o almoço já é aqui, a volta por Palermo Hollywood vem antes do Soho, para não ir e voltar: ruas Humboldt, Fitz Roy e Honduras.",st:"ok",d:40},
+soho:{n:"Lojas de Palermo Soho",b:"Palermo Soho",c:"compras",lat:-34.5886,lng:-58.4302,end:"Plaza Serrano e arredores",h:"Lojas abrem das 11h às 19h–20h.",tip:"Feliz (This is Feliz Navidad, Av. Córdoba 4517), Red Sur (Gurruchaga 1397), Puercoespín (Armenia 1535) e a Farmacity do bairro, para a NYX. Red Sur e Puercoespín fecham às 19h. Não localizei a “Nina”. Quem quiser provar choripán: Chori, na Thames 1653.",st:"ok",d:120,ab:660,fe:1200},
+libre:{n:"Almacén Libre (mercadinho sem glúten)",b:"Palermo Soho",c:"compras",lat:-34.5871,lng:-58.4278,end:"Jorge Luis Borges 1842",h:"Seg a sáb, 10h30–20h30.",tip:"Deve ser o “Soho Libre” da lista: fica em Palermo Soho, e não no Barrio Chino. Massas, biscoitos, pães e congelados sem glúten.",st:"ok",d:12,ab:630,fe:1230,dw:[1,2,3,4,5,6]},
+eltopo5:{n:"Churros El Topo (com versão sem glúten)",b:"Palermo",c:"comida",lat:-34.5896,lng:-58.4254,end:"Malabia 1784",h:"Seg a sex, 7h30–19h45.",tip:"Degustação rápida antes do jantar; dá para levar.",st:"ok",d:13,ab:450,fe:1185},
+preferido:{n:"El Preferido de Palermo (jantar)",b:"Palermo",c:"comida",lat:-34.5854,lng:-58.4253,end:"Jorge Luis Borges 2108",h:"Todos os dias, 11h30–16h e 19h–1h.",tip:"Jantar de aniversário. Sem reserva, cheguem na abertura da noite, às 19h–19h30; mais tarde a espera cresce. Milanesa e tortilla são os clássicos.",st:"ok",d:120,ab:1140},
+mnba:{n:"Museo Nacional de Bellas Artes",b:"Recoleta",c:"museu",lat:-34.5840,lng:-58.3930,end:"Av. del Libertador 1473",h:"Ter a sex, 11h–19h30; sáb e dom, 10h–19h30. Fecha às segundas. Grátis.",tip:"O térreo tem os europeus; o 1º andar, arte argentina.",st:"ok",d:100,ab:660,fe:1170,dw:NOMON,off:FEST},
+floralis:{n:"Floralis Genérica",b:"Recoleta",c:"marco",lat:-34.5817,lng:-58.3939,end:"Av. Figueroa Alcorta 2301",h:"Praça aberta.",tip:"A flor de aço fica atrás do museu, na Plaza de las Naciones Unidas.",st:"ok",d:30},
+croque:{n:"Croque Madame (almoço)",b:"Recoleta",c:"comida",lat:-34.5827,lng:-58.4013,end:"Av. del Libertador 1902, no jardim do museu",h:"Não achei o horário; costuma abrir antes do museu.",tip:"Mesas no jardim do palácio.",st:"cf",d:60},
+decorativo:{n:"Museo Nacional de Arte Decorativo",b:"Recoleta",c:"museu",lat:-34.5827,lng:-58.4011,end:"Av. del Libertador 1902",h:"Qua a dom, 13h–19h. Fecha seg e ter. Grátis, com doação opcional.",tip:"Um palácio francês com os salões preservados; uma hora basta.",st:"ok",d:85,ab:780,fe:1140,dw:WD,off:FEST},
+rosedal:{n:"El Rosedal",b:"Palermo",c:"parque",lat:-34.5713,lng:-58.4170,end:"Av. Infanta Isabel e Iraola",h:"Ter a dom, 10h–18h, com entrada até as 17h. Fecha às segundas e quando chove.",tip:"Atenção ao horário: a entrada vai só até as 17h e o jardim fecha às 18h, por isso o passeio começa às 16h20 e não às 16h30. Fecha com chuva.",st:"ok",d:95,ab:600,fe:1080,dw:NOMON,off:FEST},
+avant:{n:"Avant Garten (cerveja nos arcos)",b:"Palermo",c:"comida",lat:-34.5703,lng:-58.4215,end:"Av. del Libertador 3883",h:"Ter a sex a partir das 16h; sáb e dom a partir das 14h. Fecha às segundas.",tip:"Cerveja nos arcos, com mesas sob as árvores. Para café, o Mooi fica ao lado e vai até as 21h.",st:"ok",d:80,ab:960,dw:NOMON,off:FEST},
+dios:{n:"Dios Gelato (sorvete)",b:"Palermo",c:"comida",lat:-34.5820,lng:-58.4126,end:"Av. Las Heras 3800",h:"Todos os dias, das 8h à meia-noite.",tip:"Fica no caminho de volta para casa, na esquina do Jardín Botánico.",st:"ok",d:25,ab:480},
+mercado:{n:"Mercado de San Telmo e El Hornero",b:"San Telmo",c:"compras",lat:-34.6189,lng:-58.3735,end:"Defensa 963",h:"Todos os dias; lojas e bancas abrem do fim da manhã à noite.",tip:"O galpão de ferro de 1897, os antiquários e os brechós. Durante a visita, as empanadas do El Hornero, como degustação.",st:"ok",d:110,ab:600},
+daleost:{n:"Da Leo (almoço, com opção sem glúten)",b:"San Telmo",c:"comida",lat:-34.6193,lng:-58.3727,end:"Defensa 693",h:"Não achei o horário desta unidade.",tip:"Pizza napolitana com massa sem glúten, a 350 m do mercado. Confirmem se abre no almoço de quinta; se não, El Gauchito (Av. Independencia 414), de empanadas, abre das 12h às 16h.",st:"cf",d:60},
+moderno:{n:"Museo de Arte Moderno",b:"San Telmo",c:"museu",lat:-34.6220,lng:-58.3705,end:"Av. San Juan 350",h:"Seg e qua a sex, 11h–19h; sáb e dom, 11h–20h. Fecha às terças.",tip:"Quatro andares; tem café. Para entrar nas trilhas da Reserva Ecológica, fechada no dia 28, dá para trocar meia hora de museu por um táxi de 2 km até o Acesso Sul.",st:"ok",d:120,ab:660,fe:1200,dw:NOTUE,off:FEST},
+chino:{n:"Barrio Chino",b:"Belgrano",c:"bairro",lat:-34.5625,lng:-58.4520,end:"Arribeños e Juramento",h:"Boa parte do comércio fecha às segundas.",tip:"Fim de tarde pelas lojas e mercados da Arribeños. O arco fica ao lado da estação de trem Belgrano C.",st:"ok",d:120,ab:600,dw:NOMON},
+mokgo:{n:"Mok&Go (jantar)",b:"Belgrano",c:"comida",lat:-34.5563,lng:-58.4531,end:"Blanco Encalada 1820, loja 203 (galeria Vía Viva)",h:"Todos os dias, das 11h à meia-noite.",tip:"Jantar. Comida coreana de balcão, com poucos lugares para sentar. A opção sem glúten vem da sua lista; não verifiquei.",st:"cf",d:60,ab:660}
+};
+const DAYS=[
+{k:"28",dw:1,dow:"seg",num:28,mes:"dez",cor:"#9a6bb0",t:"Chegada, Costanera Sur e Palermo",sai:"11:55",ini:"Chegada do aeroporto AEP: uns 20 min de táxi ou app (7 km)",aviso:"A Reserva Ecológica fecha às segundas: hoje só o calçadão da Costanera Sur. E o dia passa por quatro regiões depois de um check-in às 15h, com três lugares que fecham entre 19h30 e 21h. Reordenei as paradas pelo horário de fechamento; se o check-in atrasar, cortem a Costanera.",stops:[
+ {p:"cafe28",t:"12:00",d:170,leg:{m:"pe",min:3,x:"O táxi deixa na porta; a Kentucky fica a uma quadra"}},
+ {p:"pausa28",t:"15:00",d:75,leg:{m:"pe",min:3,x:"Uma quadra, com as malas"}},
+ {p:"reserva",t:"16:40",d:60,leg:{m:"taxi",min:22,x:"Táxi ou app, 6,5 km"}},
+ {p:"oli",t:"18:10",d:55,leg:{m:"taxi",min:28,x:"Táxi ou app, 9 km, no horário de pico"}},
+ {p:"celi",t:"19:15",d:10,leg:{m:"taxi",min:7,x:"Táxi ou app, 1,4 km (a pé são 18 min)"}},
+ {p:"rapanui",t:"19:37",d:25,leg:{m:"pe",min:12,x:"900 m pela Honduras até a Malabia"}},
+ {p:"ateneo",t:"20:15",d:45,leg:{m:"taxi",min:12,x:"Táxi ou app, 3,2 km"}}],
+ volta:{m:"pe",min:13,x:"1 km pela Av. Santa Fe"},fim:"21:15"},
+{k:"29",dw:2,dow:"ter",num:29,mes:"dez",cor:"#7b5ea7",t:"Centro histórico",sai:"10:05",info:"Tudo a pé depois do metrô, do Barolo às Galerías, com o sorvete no caminho de volta. O fim da tarde fica livre.",stops:[
+ {p:"barolo",t:"10:30",d:20,leg:{m:"subte",min:24,x:"Linha H: Santa Fe → Once (3 estações), baldeação para a linha A: Plaza Miserere → Sáenz Peña (4 estações)"}},
+ {p:"obelisco",t:"11:15",d:20,leg:{m:"pe",min:14,x:"1 km pela Av. 9 de Julio"}},
+ {p:"dulce30",t:"11:37",d:13,leg:{m:"pe",min:2,x:"Na esquina da praça"}},
+ {p:"penia",t:"12:05",d:85,leg:{m:"pe",min:15,x:"1,2 km pela Av. Corrientes"}},
+ {p:"colon",t:"13:40",d:15,leg:{m:"pe",min:10,x:"800 m pela Tucumán até a Plaza Lavalle"}},
+ {p:"pacifico",t:"14:10",d:100,leg:{m:"pe",min:11,x:"850 m pela Av. Córdoba, cruzando a 9 de Julio"}},
+ {p:"cadore",t:"16:15",d:30,leg:{m:"subte",min:18,x:"Linha B: Florida → Callao (3 estações); a pé são 1,7 km pela Av. Corrientes"}}],
+ volta:{m:"subte",min:14,x:"550 m até Callao e linha D → Pueyrredón (2 estações)"},fim:"17:00"},
+{k:"30",dw:3,dow:"qua",num:30,mes:"dez",cor:"#d06f1f",t:"Casa Rosada, Catedral e MALBA",sai:"10:35",info:"Manhã na Plaza de Mayo, almoço no Santos Manjares e a tarde no MALBA, que às quartas fica aberto até as 20h. O bar no fim é opcional.",stops:[
+ {p:"rosada",t:"11:00",d:100,leg:{m:"subte",min:22,x:"Linha D: Pueyrredón → Catedral (5 estações)"}},
+ {p:"catedral",t:"12:50",d:30,leg:{m:"pe",min:4,x:"Cruzando a Plaza de Mayo"}},
+ {p:"manjares",t:"13:45",d:90,leg:{m:"subte",min:20,x:"Linha D: Catedral → 9 de Julio (1 estação) e 700 m pela Carlos Pellegrini; a pé são 1,5 km"}},
+ {p:"malba",t:"16:00",d:120,leg:{m:"taxi",min:18,x:"Táxi ou app, 5 km"}},
+ {p:"tresmonos",t:"18:30",d:90,leg:{m:"taxi",min:12,x:"Táxi ou app, 2,8 km"}}],
+ volta:{m:"subte",min:22,x:"600 m até Plaza Italia e linha D → Pueyrredón (4 estações)"},fim:"20:25"},
+{k:"31",dw:4,dow:"qui",num:31,mes:"dez",cor:"#c2386b",t:"Calle Arroyo, compras da ceia e réveillon",sai:"10:35",aviso:"Dia reduzido: quase tudo fecha por volta das 18h, e as atividades terminam às 15h30. O metrô encerra cedo: a ida para Puerto Madero e a volta de Palermo são de táxi ou app.",stops:[
+ {p:"arroyo",t:"11:00",d:75,leg:{m:"bus",min:22,x:"Colectivo 152 pela Av. Santa Fe até a altura da Suipacha e 400 m a pé. De táxi são 2,5 km, 10 min"}},
+ {p:"empas31",t:"12:30",d:40,leg:{m:"pe",min:5,x:"350 m até a Av. Santa Fe"}},
+ {p:"angel",t:"13:30",d:35,leg:{m:"pe",min:20,x:"1,5 km pela Suipacha até a Sarmiento (de táxi, 6 min)"}},
+ {p:"mercadoceia",t:"14:30",d:45,leg:{m:"taxi",min:12,x:"Táxi ou app, 3 km, por causa das garrafas. De metrô: linha D, Tribunales → Pueyrredón"}},
+ {p:"reveillon",t:"22:30",d:270,leg:{m:"taxi",min:15,x:"Depois de descansar e da ceia em casa: táxi ou app, 5 km até Puerto Madero"}}],
+ volta:{m:"taxi",min:15,x:"De Palermo Soho, táxi ou app, 3,5 km, com tarifa alta e espera"},fim:"3:15"},
+{k:"1",dw:5,dow:"sex",num:1,mes:"jan",cor:"#23898a",t:"Passeio ao ar livre e pôr do sol na Costanera Norte",sai:"12:10",aviso:"1º/1 é feriado: o Jardín Botánico e o Ecoparque costumam fechar, então o primeiro passeio é só pelo entorno. Restaurantes e supermercados também fecham em boa parte: almoço e jantar em casa.",stops:[
+ {p:"italia1",t:"12:30",d:90,leg:{m:"subte",min:14,x:"Linha D: Pueyrredón → Plaza Italia (4 estações); no feriado os trens demoram mais"}},
+ {p:"pausa1",t:"14:20",d:170,leg:{m:"subte",min:16,x:"Linha D: Plaza Italia → Pueyrredón (4 estações)"}},
+ {p:"costanorte",t:"17:30",d:180,leg:{m:"taxi",min:20,x:"Táxi ou app, 6 km. Não há metrô"}}],
+ volta:{m:"taxi",min:20,x:"Táxi ou app, 6 km"},fim:"20:50"},
+{k:"2",dw:6,dow:"sáb",num:2,mes:"jan",cor:"#3f8f3a",t:"La Boca e bondinho histórico de Caballito",sai:"9:45",info:"La Boca de manhã, um táxi até Almagro para a basílica e a linha A até o bondinho, que no verão começa a rodar às 17h.",stops:[
+ {p:"caminito",t:"10:30",d:90,leg:{m:"bus",min:45,x:"Colectivo 152 pela Av. Santa Fe até La Boca (confiram a parada no Google Maps). De táxi ou app são 7 km, uns 25 min"}},
+ {p:"bombonera",t:"12:10",d:45,leg:{m:"pe",min:6,x:"400 m pela Del Valle Iberlucea"}},
+ {p:"janela",t:"13:05",d:75,leg:{m:"pe",min:6,x:"400 m de volta ao Caminito"}},
+ {p:"basilica",t:"15:00",d:45,leg:{m:"taxi",min:28,x:"Táxi ou app, 8,5 km. De transporte público leva mais de uma hora"}},
+ {p:"tranvia",t:"16:30",d:75,leg:{m:"subte",min:22,x:"Linha A: Castro Barros → Puán (4 estações) e 700 m a pé pela Emilio Mitre"}}],
+ volta:{m:"subte",min:40,x:"700 m até Puán e linha A → Plaza Miserere (6 estações), baldeação para a linha H: Once → Santa Fe (3 estações)"},fim:"18:25"},
+{k:"3",dw:0,dow:"dom",num:3,mes:"jan",cor:"#a7821a",t:"Feira de San Telmo",sai:"10:15",info:"O dia todo na feira, descendo a Defensa. Sem Mercado de San Telmo nem El Hornero, que ficam para o dia 7.",stops:[
+ {p:"feria",t:"10:40",d:165,leg:{m:"subte",min:22,x:"Linha D: Pueyrredón → Catedral (5 estações); a feira começa na Plaza de Mayo"}},
+ {p:"brigada",t:"13:30",d:85,leg:{m:"pe",min:3,x:"Na Estados Unidos, a meia quadra da Defensa"}},
+ {p:"quorum",t:"15:05",d:25,leg:{m:"pe",min:4,x:"300 m seguindo a feira pela Defensa"}},
+ {p:"dorrego",t:"15:35",d:75,leg:{m:"pe",min:3,x:"Uma quadra"}}],
+ volta:{m:"subte",min:36,x:"800 m até San Juan, linha C → Diagonal Norte (4 estações), baldeação para a linha D: 9 de Julio → Pueyrredón (4 estações)"},fim:"17:30"},
+{k:"4",dw:1,dow:"seg",num:4,mes:"jan",cor:"#d1508a",t:"Compras em Avellaneda",sai:"9:45",info:"Dia de compras em Flores, com almoço no meio. Depois, descanso em casa e um jantar tranquilo de massas.",stops:[
+ {p:"flores",t:"10:30",d:150,leg:{m:"subte",min:45,x:"Linha H: Santa Fe → Once (3 estações), baldeação para a linha A: Plaza Miserere → San José de Flores (8 estações) e cerca de 1 km a pé até a Av. Avellaneda (confiram no mapa)"}},
+ {p:"mara",t:"13:05",d:55,leg:{m:"pe",min:5,x:"400 m pela própria Avellaneda"}},
+ {p:"flores2",t:"14:05",d:150,leg:{m:"pe",min:5,x:"500 m até a Aranguren, a rua paralela"}},
+ {p:"pausa4",t:"17:25",d:85,leg:{m:"subte",min:45,x:"O caminho de volta: linha A até Plaza Miserere e linha H até Santa Fe. De táxi são 9 km"}},
+ {p:"lookin",t:"19:05",d:20,leg:{m:"taxi",min:9,x:"Táxi ou app, 1,9 km (a pé são 24 min)"}},
+ {p:"alacena",t:"19:30",d:100,leg:{m:"pe",min:2,x:"100 m, na mesma rua"}}],
+ volta:{m:"taxi",min:9,x:"Táxi ou app, 1,9 km"},fim:"21:20"},
+{k:"5",dw:2,dow:"ter",num:5,mes:"jan",cor:"#2f6fd0",t:"Aniversário: Museu do Automóvel e Palermo",sai:"11:50",info:"Dia especial e sem correria: museu de carros, almoço sem glúten, Palermo Hollywood e Soho à tarde e jantar no El Preferido. Sem bar nem balada.",stops:[
+ {p:"souli",t:"11:55",d:10,leg:{m:"pe",min:2,x:"150 m pela Av. Santa Fe"}},
+ {p:"aca",t:"12:30",d:80,leg:{m:"taxi",min:10,x:"Táxi ou app, 2,3 km (a pé são 28 min)"}},
+ {p:"lasflores",t:"14:20",d:70,leg:{m:"taxi",min:15,x:"Táxi ou app, 5 km"}},
+ {p:"hollywood",t:"15:35",d:40,leg:{m:"pe",min:2,x:"Já no bairro"}},
+ {p:"soho",t:"16:35",d:120,leg:{m:"pe",min:18,x:"1,4 km pela Honduras até a Plaza Serrano"}},
+ {p:"libre",t:"18:40",d:12,leg:{m:"pe",min:5,x:"350 m pela Honduras até a Borges"}},
+ {p:"eltopo5",t:"19:00",d:13,leg:{m:"pe",min:6,x:"450 m pela Borges e pela Costa Rica até a Malabia"}},
+ {p:"preferido",t:"19:30",d:120,leg:{m:"pe",min:8,x:"600 m pela Malabia e pela Guatemala"}}],
+ volta:{m:"subte",min:20,x:"600 m até Plaza Italia e linha D → Pueyrredón (4 estações). Depois das 22h30, táxi ou app"},fim:"21:50"},
+{k:"6",dw:3,dow:"qua",num:6,mes:"jan",cor:"#8a5a44",t:"Museus, Floralis e Rosedal",sai:"10:35",info:"Os museus e a Floralis ficam em linha, a pé; depois, um táxi curto até o Rosedal e o fim de tarde nos arcos. Se chover, o Rosedal fecha.",stops:[
+ {p:"mnba",t:"11:00",d:100,leg:{m:"pe",min:25,x:"1,9 km pela Av. Pueyrredón (de táxi, 8 min)"}},
+ {p:"floralis",t:"12:45",d:30,leg:{m:"pe",min:4,x:"300 m, atrás do museu"}},
+ {p:"croque",t:"13:30",d:60,leg:{m:"pe",min:11,x:"850 m pela Av. del Libertador"}},
+ {p:"decorativo",t:"14:32",d:85,leg:{m:"pe",min:1,x:"No mesmo palácio"}},
+ {p:"rosedal",t:"16:20",d:95,leg:{m:"taxi",min:10,x:"Táxi ou app, 2,8 km (a pé são 35 min)"}},
+ {p:"avant",t:"18:05",d:80,leg:{m:"pe",min:5,x:"Nos arcos do viaduto, em frente ao parque"}},
+ {p:"dios",t:"19:50",d:25,leg:{m:"taxi",min:8,x:"Táxi ou app, 1,9 km (a pé são 24 min pela Av. Sarmiento)"}}],
+ volta:{m:"pe",min:22,x:"1,7 km pela Av. Las Heras e pela Av. Santa Fe (ou linha D, Plaza Italia → Pueyrredón)"},fim:"20:40"},
+{k:"7",dw:4,dow:"qui",num:7,mes:"jan",cor:"#5f7fc4",t:"Mercado de San Telmo, Arte Moderna e Barrio Chino",sai:"10:00",info:"San Telmo de manhã e no começo da tarde; depois, uma travessia longa até Belgrano, do outro lado da cidade, para o fim de tarde no Barrio Chino.",stops:[
+ {p:"mercado",t:"10:30",d:110,leg:{m:"subte",min:30,x:"Linha D: Pueyrredón → 9 de Julio (4 estações), baldeação para a linha C: Diagonal Norte → Independencia (3 estações) e 600 m a pé"}},
+ {p:"daleost",t:"12:30",d:60,leg:{m:"pe",min:5,x:"350 m pela Defensa"}},
+ {p:"moderno",t:"13:45",d:120,leg:{m:"pe",min:8,x:"600 m pela Defensa até a Av. San Juan"}},
+ {p:"chino",t:"17:00",d:120,leg:{m:"subte",min:55,x:"800 m até San Juan, linha C → Diagonal Norte (4 estações), baldeação para a linha D: 9 de Julio → Juramento (13 estações) e 600 m a pé. De táxi são 13 km, 30 a 40 min"}},
+ {p:"mokgo",t:"19:10",d:60,leg:{m:"pe",min:9,x:"700 m subindo a Arribeños até a galeria Vía Viva"}}],
+ volta:{m:"subte",min:33,x:"1 km até Juramento e linha D → Pueyrredón (9 estações)"},fim:"20:45"},
+{k:"8",dw:5,dow:"sex",num:8,mes:"jan",cor:"#6b8f5a",t:"Retorno",nota:"Saída pela manhã, sem passeios programados. Deixem as malas organizadas na noite anterior. Até o AEP são uns 20 min de táxi ou app.",stops:[]}
+];
+// tipos de comida e opções de troca. f = paradas que a opção pode substituir; sg = tem opção sem glúten
+const FK={parrilla:"Parrilla",empanada:"Empanada",pizza:"Pizza e massa",cafe:"Café e padaria",doce:"Sorvete e doce",bar:"Bar",lanche:"Lanche",mercado:"Mercado"};
+const FT={cafe28:"cafe",oli:"cafe",celi:"empanada",rapanui:"doce",penia:"parrilla",cadore:"doce",manjares:"parrilla",tresmonos:"bar",empas31:"empanada",angel:"mercado",mercadoceia:"mercado",reveillon:"bar",janela:"empanada",brigada:"parrilla",mara:"lanche",alacena:"pizza",lasflores:"cafe",libre:"mercado",eltopo5:"doce",preferido:"parrilla",croque:"cafe",avant:"bar",dios:"doce",mercado:"empanada",daleost:"pizza",mokgo:"lanche"};
+const SGP=new Set(["celi","lasflores","libre","eltopo5","daleost","mokgo"]);
+const ALT=[
+{n:"Mostaza",end:"Av. Santa Fe 3253",b:"Palermo",k:"lanche",sg:1,o:"Hambúrguer de rede, 10h–23h, a 700 m de casa. A opção sem glúten vem da sua lista: confirmem os cuidados com contaminação cruzada.",f:["oli","lasflores","alacena"]},
+{n:"La Cocina",end:"Av. Pueyrredón 1508",b:"Recoleta",k:"empanada",o:"Empanadas e locro, a 250 m de casa. Seg a sáb, 12h–15h30 e 19h–0h.",f:["cafe28","empas31"]},
+{n:"Kentucky",end:"Av. Santa Fe 2702",b:"Recoleta",k:"pizza",o:"Pizza e empanada a uma quadra de casa, aberta até de madrugada.",f:["cafe28","pausa1"]},
+{n:"Lucciano's",end:"",b:"Palermo",k:"doce",o:"Sorveteria de rede; vejam no mapa a unidade mais próxima no dia 30 ou 31.",f:["rapanui","tresmonos"]},
+{n:"Santos Manjares",end:"Paraguay 938",b:"Retiro",k:"parrilla",o:"Se preferirem inverter com o almoço do dia 30: fica a 500 m das Galerías Pacífico.",f:["penia"]},
+{n:"Güerrín",end:"Av. Corrientes 1368",b:"San Nicolás",k:"pizza",o:"A pizzaria clássica da Corrientes, a 450 m do Obelisco; das 11h à 1h.",f:["penia"]},
+{n:"Morris Mousse",end:"Paraná 1052",b:"Recoleta",k:"doce",o:"Mousse de chocolate, a 600 m do Teatro Colón. Seg a sex, 11h–19h30.",f:["cadore"]},
+{n:"Parrilla Peña",end:"Rodríguez Peña 682",b:"Recoleta",k:"parrilla",o:"Se preferirem inverter com o almoço do dia 29.",f:["manjares"]},
+{n:"Avant Garten",end:"Av. del Libertador 3883",b:"Palermo",k:"bar",o:"Cerveja nos arcos do Rosedal, a 1,8 km do MALBA; às quartas abre às 16h.",f:["tresmonos"]},
+{n:"Salón 1923",end:"Av. de Mayo 1370, 16º andar",b:"Monserrat",k:"bar",o:"Terraço do Palacio Barolo, para um pôr do sol; qua a seg, 9h–23h, com reserva paga que vira consumação. Fecha às terças, por isso não entrou no dia 29.",f:["tresmonos"]},
+{n:"Brechós Galería 5ta Avenida e Juan Pérez",end:"Av. Santa Fe 1270 e M. T. de Alvear 1355",b:"Recoleta",k:"loja",o:"A 500 m da Calle Arroyo. Confirmem se abrem no dia 31.",f:["arroyo"]},
+{n:"Pain du Jour Recoleta",end:"Montevideo 1601",b:"Recoleta",k:"cafe",sg:1,o:"Café e padaria sem glúten, a 800 m da Calle Arroyo.",f:["empas31"]},
+{n:"El Sanjuanino",end:"Posadas 1515",b:"Recoleta",k:"empanada",o:"Empanada de carne cortada a faca, a 650 m da Arroyo; 12h–16h. Confirmem o dia 31.",f:["empas31"]},
+{n:"Palacio Duhau (café)",end:"Av. Alvear 1661",b:"Recoleta",k:"cafe",o:"Café no jardim do hotel, a 650 m da Arroyo.",f:["empas31"]},
+{n:"Kraken",end:"Av. Alicia Moreau de Justo 970",b:"Puerto Madero",k:"bar",o:"Bar na beira do dique 3; não publica horário para a noite do dia 31.",f:["reveillon"]},
+{n:"Kika Club",end:"Honduras 5339",b:"Palermo Soho",k:"bar",o:"Abre de madrugada, a partir da 1h.",f:["reveillon"]},
+{n:"Bosques de Palermo (lagos)",end:"Av. Sarmiento e Av. Infanta Isabel",b:"Palermo",k:"passeio",o:"Parque sem portão, aberto no feriado, a 1 km da Plaza Italia. O Rosedal, dentro dele, fecha.",f:["italia1"]},
+{n:"Cadore",end:"Av. Corrientes 1695",b:"San Nicolás",k:"doce",o:"O Google mostra abertura às 18h no feriado, se quiserem sair para um sorvete depois do pôr do sol.",f:["costanorte"]},
+{n:"Da Leo (Caballito)",end:"Méndez de Andes 715",b:"Caballito",k:"pizza",sg:1,o:"Pizza napolitana com massa sem glúten, a 1,4 km do bondinho. Abre às 19h, para quem quiser jantar no bairro.",f:["tranvia"]},
+{n:"Dios Gelato (Caballito)",end:"Riglos 303",b:"Caballito",k:"doce",o:"Sorvete a 750 m do bondinho; não achei o horário da unidade.",f:["tranvia"]},
+{n:"La Guitarrita (Caballito)",end:"Av. La Plata 225",b:"Caballito",k:"pizza",o:"Pizza tradicional, das 10h à 1h.",f:["tranvia"]},
+{n:"El Gauchito",end:"Av. Independencia 414",b:"San Telmo",k:"empanada",o:"Empanadas, a meia quadra da Defensa; só dinheiro. Qua a seg, 12h–16h.",f:["brigada","daleost"]},
+{n:"La Choripanería",end:"Bolívar 954, loja 42 (dentro do Mercado)",b:"San Telmo",k:"lanche",o:"Choripán no balcão; deve ser a “La Chori” da lista.",f:["daleost"]},
+{n:"Lo de Nao",end:"Av. Avellaneda 2099",b:"Flores",k:"lanche",o:"Rotisseria de bairro com pratos caseiros, 12h–16h; fora da sua lista.",f:["mara"]},
+{n:"La Piccola",end:"El Salvador 5801",b:"Palermo Hollywood",k:"pizza",o:"Massas, do meio-dia à meia-noite.",f:["alacena"]},
+{n:"Sintaxis",end:"Nicaragua 4849",b:"Palermo Soho",k:"cafe",sg:1,o:"Padaria, restaurante e produtos sem glúten. Ter a sáb, 10h–23h.",f:["lasflores","soho"]},
+{n:"Chori",end:"Thames 1653",b:"Palermo Soho",k:"lanche",o:"Degustação de choripán, do meio-dia à meia-noite.",f:["soho","eltopo5"]},
+{n:"Dudou Vintage",end:"Guatemala 4334",b:"Palermo",k:"loja",o:"Brechó de dois andares, a 500 m do El Preferido; até 20h.",f:["soho"]},
+{n:"Dulce de Leche & Co. (Palermo)",end:"José A. Cabrera 5061",b:"Palermo Soho",k:"doce",o:"Alfajores, 12h–21h.",f:["soho"]},
+{n:"Feira vintage OGA Misericordia",end:"Pacheco de Melo 2256",b:"Recoleta",k:"loja",o:"Só terças e quintas, 10h–16h30, a 750 m de casa: cabe antes do museu, se abrir em janeiro.",f:["souli"]},
+{n:"La Cabrera",end:"José A. Cabrera 5127",b:"Palermo Soho",k:"parrilla",o:"Happy hour das 18h30 às 20h, com desconto.",f:["preferido"]},
+{n:"Secretito",end:"Av. Dorrego 2720",b:"Palermo",k:"parrilla",o:"Parrilla sem placa na porta. Ter a sáb, 19h30–23h.",f:["preferido"]},
+{n:"Las Flores",end:"Gorriti 5870",b:"Palermo Hollywood",k:"cafe",sg:1,o:"Alternativa sem glúten ao Croque Madame, mas a 5 km do museu.",f:["croque"]},
+{n:"Mooi",end:"Av. Infanta Isabel 110",b:"Palermo",k:"cafe",o:"Café nos arcos do Rosedal, 8h–21h, para quem preferir café a cerveja.",f:["avant"]},
+{n:"Empanadas Calientes",end:"Mendoza 1437",b:"Belgrano",k:"empanada",o:"A 500 m do Barrio Chino. Às quintas, do meio-dia à meia-noite.",f:["mokgo"]},
+{n:"Churros El Topo (Belgrano)",end:"Av. Juramento 2445",b:"Belgrano",k:"doce",sg:1,o:"Ao lado do metrô Juramento; fecha às 19h30.",f:["chino"]},
+{n:"Museo del Automóvil (Villa Real)",end:"Irigoyen 2265",b:"Villa Real",k:"passeio",o:"Coleção maior, mas a 14 km de casa e sem horário publicado no Google.",f:["aca"]},
+{n:"La Nelly",end:"Olivos ou Ciudadela",b:"Fora da cidade",k:"parrilla",o:"As duas unidades que encontrei ficam a mais de 10 km de casa, fora de qualquer dia.",f:[]},
+{n:"La Criolla",end:"Av. Córdoba 5900",b:"Chacarita",k:"parrilla",o:"Sáb e dom, 12h–16h e 20h–0h. Fica em Chacarita, longe de San Telmo e de La Boca.",f:[]},
+{n:"Churros Olleros",end:"Olleros 4167",b:"Chacarita",k:"doce",o:"Fica em Chacarita, fora das rotas; o Google mostra a loja fechada até 1º/1.",f:[]},
+{n:"Amasadero",end:"Av. Dr. Ricardo Balbín 2551",b:"Belgrano R",k:"cafe",o:"Medialuna e chipá, para um café da manhã. A 2,5 km do Barrio Chino; confirmem se é essa a unidade.",f:[]},
+{n:"Güerrín e La Guitarrita (Palermo)",end:"Av. Corrientes 1368 e Niceto Vega 4942",b:"Centro e Palermo",k:"pizza",o:"Pizzas tradicionais, abertas até de madrugada, para uma noite sem programa.",f:[]}
+];
+const altsFor=id=>ALT.filter(a=>a.f.includes(id));
+const DAYK={};DAYS.forEach(d=>DAYK[d.k]=d);
+const HAND={};DAYS.forEach(d=>{let prev="casa";d.stops.forEach(s=>{HAND[prev+">"+s.p]=s.leg;prev=s.p});if(d.volta)HAND[prev+">casa"]=d.volta});
+const SUBTE=[
+{id:"D",c:"#1a9a5b",pts:[["Catedral",-34.6075,-58.3741],["9 de Julio",-34.6045,-58.3805],["Tribunales",-34.6017,-58.3846],["Callao",-34.5995,-58.3925],["Facultad de Medicina",-34.5993,-58.3977],["Pueyrredón",-34.5945,-58.4025],["Agüero",-34.5917,-58.4072],["Bulnes",-34.5884,-58.4112],["Scalabrini Ortiz",-34.5851,-58.4156],["Plaza Italia",-34.5811,-58.4212],["Palermo",-34.5781,-58.4257],["Ministro Carranza",-34.5753,-58.4347],["Olleros",-34.5700,-58.4445],["José Hernández",-34.5662,-58.4520],["Juramento",-34.5623,-58.4565],["Congreso de Tucumán",-34.5555,-58.4622]]},
+{id:"H",c:"#e5b800",pts:[["Facultad de Derecho",-34.5830,-58.3920],["Las Heras",-34.5874,-58.3970],["Santa Fe",-34.5950,-58.4032],["Córdoba",-34.5985,-58.4035],["Corrientes",-34.6045,-58.4055],["Once",-34.6090,-58.4063],["Venezuela",-34.6150,-58.4046],["Humberto I",-34.6230,-58.4023],["Inclán",-34.6292,-58.4008],["Caseros",-34.6357,-58.3987]]},
+{id:"A",c:"#18a8d8",pts:[["Plaza de Mayo",-34.6088,-58.3711],["Perú",-34.6086,-58.3745],["Piedras",-34.6088,-58.3790],["Lima",-34.6091,-58.3822],["Sáenz Peña",-34.6094,-58.3867],["Congreso",-34.6092,-58.3927],["Pasco",-34.6094,-58.3984],["Alberti",-34.6098,-58.4013],["Plaza Miserere",-34.6098,-58.4068],["Loria",-34.6107,-58.4152],["Castro Barros",-34.6117,-58.4215],["Río de Janeiro",-34.6152,-58.4295],["Acoyte",-34.6182,-58.4366],["Primera Junta",-34.6204,-58.4413],["Puán",-34.6235,-58.4487],["Carabobo",-34.6265,-58.4567],["San José de Flores",-34.6288,-58.4634]]},
+{id:"B",c:"#e0352b",pts:[["L. N. Alem",-34.6030,-58.3700],["Florida",-34.6033,-58.3745],["C. Pellegrini",-34.6037,-58.3807],["Uruguay",-34.6040,-58.3870],["Callao",-34.6044,-58.3925],["Pasteur",-34.6047,-58.3995],["Pueyrredón",-34.6046,-58.4054],["Carlos Gardel",-34.6041,-58.4117],["Medrano",-34.6031,-58.4210],["Ángel Gallardo",-34.6021,-58.4310],["Malabia",-34.5990,-58.4395],["Dorrego",-34.5913,-58.4476],["Federico Lacroze",-34.5873,-58.4553]]},
+{id:"C",c:"#2b56b5",pts:[["Retiro",-34.5917,-58.3748],["San Martín",-34.5953,-58.3776],["Lavalle",-34.6020,-58.3781],["Diagonal Norte",-34.6048,-58.3795],["Av. de Mayo",-34.6090,-58.3807],["Moreno",-34.6123,-58.3806],["Independencia",-34.6181,-58.3802],["San Juan",-34.6221,-58.3799],["Constitución",-34.6276,-58.3815]]}
+];
+const COAST=[[-34.530,-58.452],[-34.545,-58.428],[-34.560,-58.408],[-34.572,-58.390],[-34.582,-58.374],[-34.592,-58.363],[-34.600,-58.357],[-34.616,-58.352],[-34.632,-58.347],[-34.660,-58.345]];
+const HOODS=[["Belgrano",-34.560,-58.441],["Palermo",-34.580,-58.424],["Recoleta",-34.589,-58.397],["Retiro",-34.592,-58.381],["Centro",-34.6055,-58.388],["Puerto Madero",-34.615,-58.3625],["San Telmo",-34.6195,-58.3765],["La Boca",-34.634,-58.366],["Chacarita",-34.590,-58.452],["Caballito",-34.619,-58.440],["Flores",-34.631,-58.470]];
+const CITY={s:-34.645,n:-34.548,w:-58.482,e:-58.352};
+const ZOOM={tudo:CITY,centro:{s:-34.628,n:-34.588,w:-58.402,e:-58.356},palermo:{s:-34.602,n:-34.556,w:-58.460,e:-58.384}};
+
+/* ---------- estado ---------- */
+const boot=(window.claude&&window.claude.hot&&window.claude.hot.data)||{};
+const state={tab:boot.tab||"roteiro",day:boot.day||"28",view:boot.view||"lista",me:null,mapDay:boot.mapDay||"todos",zoom:boot.zoom||"tudo",sel:null,mv:boot.mv&&isFinite(boot.mv.k)?boot.mv:{k:1,tx:0,ty:0}};
+try{const m=localStorage.getItem("ba27.me");if(PEOPLE.some(p=>p.id===m))state.me=m;}catch(e){}
+let favs=new Set(), done=new Map(), agenda=new Map(), custom=new Map(), db=null, mode="carregando";
+state.food=boot.food||"todos";const openAlt=new Set();
+let sheet=null, pick=null, pickZoom="tudo", GEO=null, resetArmed=false;
+
+/* ---------- utilitários ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tm=s=>{const[a,b]=s.split(":").map(Number);return a*60+b};
+const fmt=m=>{m=((m%1440)+1440)%1440;return Math.floor(m/60)+":"+String(m%60).padStart(2,"0")};
+const dur=m=>m<60?m+" min":(Math.floor(m/60)+" h"+(m%60?" "+m%60:""));
+const MODE={pe:"a pé",subte:"metrô",taxi:"táxi/app",bus:"ônibus",nd:"trajeto"};
+const place=id=>P[id]||custom.get(id);
+const gmaps=p=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([p.n,p.end,"Buenos Aires"].filter(Boolean).join(", "));
+const fotos=p=>"https://www.google.com/search?tbm=isch&q="+encodeURIComponent(p.n+" Buenos Aires");
+const rota=seq=>{const o="Av. Santa Fe 2602, Buenos Aires";return "https://www.google.com/maps/dir/"+[o,...seq.map(i=>place(i).n+", Buenos Aires"),o].map(encodeURIComponent).join("/")};
+const svg=(path,cls)=>`<svg viewBox="0 0 24 24" aria-hidden="true"${cls?` class="${cls}"`:""}><path d="${path}"/></svg>`;
+const av=(p,sm)=>`<img class="av${sm?" sm":""}" src="${p.f}" alt="${p.n}" title="${p.n}" style="border-color:${p.c}">`;
+const dlabel=d=>d.dow+" "+d.num+"/"+(d.mes==="dez"?12:1);
+function toast(t){const el=$("#toast");el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,4200)}
+
+/* ---------- trajetos automáticos ---------- */
+const km=(a,b)=>{const dy=(a.lat-b.lat)*111.2,dx=(a.lng-b.lng)*111.2*Math.cos(34.6*Math.PI/180);return Math.sqrt(dx*dx+dy*dy)};
+const walkMin=k=>Math.max(2,Math.round(k*1.3*12.5));
+const ST=[];SUBTE.forEach(l=>l.pts.forEach((p,i)=>ST.push({l:l.id,i,n:p[0],lat:p[1],lng:p[2]})));
+const XFER=[];ST.forEach(a=>ST.forEach(b=>{if(a.l!==b.l&&km(a,b)<.3)XFER.push([a,b])}));
+const est=n=>n+(n===1?" estação":" estações");
+function route(aId,bId){
+  const key=aId+">"+bId;if(HAND[key])return HAND[key];
+  const a=aId==="casa"?CASA:place(aId),b=bId==="casa"?CASA:place(bId);
+  if(!a||!b||a.lat==null||b.lat==null)return{m:"nd",min:0,x:"Um dos lugares está sem localização no mapa, então não dá para estimar o trajeto"};
+  const k=km(a,b),w=walkMin(k),kt=(k*1.35).toFixed(1).replace(".",",");
+  if(w<=20)return{m:"pe",min:w,x:"Cerca de "+(k*1.3<1?Math.round(k*13)*100+" m":(k*1.3).toFixed(1).replace(".",",")+" km")+" a pé"};
+  const near=p=>ST.map(s=>({s,w:walkMin(km(p,s))})).filter(x=>x.w<=11);
+  let best=null;
+  near(a).forEach(A=>near(b).forEach(B=>{
+    if(A.s.l===B.s.l){const n=Math.abs(A.s.i-B.s.i);if(!n)return;const t=A.w+4+Math.round(n*2.1)+B.w;
+      if(!best||t<best.t)best={t,x:`Linha ${A.s.l}: ${A.s.n} → ${B.s.n} (${est(n)})`,wa:A.w,wb:B.w}}
+    else XFER.forEach(([x,y])=>{if(x.l!==A.s.l||y.l!==B.s.l)return;const n1=Math.abs(A.s.i-x.i),n2=Math.abs(y.i-B.s.i);if(!n1||!n2)return;
+      const t=A.w+4+Math.round(n1*2.1)+6+Math.round(n2*2.1)+B.w;
+      if(!best||t<best.t)best={t,x:`Linha ${A.s.l}: ${A.s.n} → ${x.n} (${est(n1)}), baldeação para a linha ${B.s.l}: ${y.n} → ${B.s.n} (${est(n2)})`,wa:A.w,wb:B.w}})}));
+  const taxi=Math.round(k*1.35*3.2+5);
+  if(best&&best.t<=taxi+18)return{m:"subte",min:best.t,x:best.x+`. A pé: ${best.wa} min até a estação e ${best.wb} min na chegada`};
+  return{m:"taxi",min:taxi,x:`Táxi ou app, ${kt} km. Sem metrô prático neste trecho`};
+}
+
+/* ---------- plano do roteiro (padrão + mudanças salvas) ---------- */
+function plan(){
+  const pos={};DAYS.forEach(d=>d.stops.forEach((s,i)=>pos[s.p]={day:d.k,ord:(i+1)*10}));
+  custom.forEach((v,id)=>pos[id]={day:"fora",ord:0});
+  agenda.forEach((v,id)=>{if(pos[id]&&(DAYK[v.day]||v.day==="fora"))pos[id]={day:v.day,ord:v.ord}});
+  const by={fora:[]};DAYS.forEach(d=>by[d.k]=[]);
+  Object.keys(pos).forEach(id=>by[pos[id].day].push({id,ord:pos[id].ord}));
+  Object.keys(by).forEach(k=>by[k].sort((a,b)=>a.ord-b.ord||(a.id<b.id?-1:1)));
+  return by;
+}
+let PLAN=plan();
+const seqOf=k=>PLAN[k].map(x=>x.id);
+function whereIs(id){for(const d of DAYS){const i=PLAN[d.k].findIndex(x=>x.id===id);if(i>=0)return{d,i}}return null}
+function sched(d){
+  const seq=seqOf(d.k),base=d.stops.map(s=>s.p),same=seq.length===base.length&&seq.every((p,i)=>p===base[i]);
+  if(!seq.length)return{auto:!same,stops:[]};
+  if(same)return{auto:false,sai:d.sai,fim:d.fim,volta:d.volta,stops:d.stops.map(s=>({p:s.p,t:tm(s.t),d:s.d,leg:s.leg}))};
+  let cur=tm(d.sai||"10:00"),prev="casa";const out=[];
+  seq.forEach(id=>{const p=place(id),leg=route(prev,id);let a=Math.ceil((cur+leg.min)/5)*5;if(p.ab&&a<p.ab)a=p.ab;out.push({p:id,t:a,d:p.d||60,leg});cur=a+(p.d||60);prev=id});
+  const volta=route(prev,"casa");
+  return{auto:true,sai:fmt(out[0].t-out[0].leg.min),fim:fmt(cur+volta.min),volta,stops:out};
+}
+function status(id,d,s){
+  const p=place(id);
+  if((p.dw&&!p.dw.includes(d.dw))||(p.off&&p.off.includes(d.k)))return'<span class="pill fe">Fechado neste dia</span>';
+  let o=p.custom?'<span class="pill cf">Confiram o horário</span>':p.st==="ok"?'<span class="pill ok">Aberto neste dia</span>':'<span class="pill cf">Confirmar antes</span>';
+  if(s&&p.fe&&s.t+Math.min(s.d,45)>p.fe)o+='<span class="pill fe">Chega depois de fechar</span>';
+  return o;
+}
+const closedOn=(id,d)=>{const p=place(id);return(p.dw&&!p.dw.includes(d.dw))||(p.off&&p.off.includes(d.k))};
+
+/* ---------- dados compartilhados (com reserva local) ---------- */
+function setMode(m){mode=m;$("#sync").textContent={carregando:"Carregando marcações…",ok:"Roteiro, corações e visitas são compartilhados: o que um muda, os outros veem.",local:"Mudanças salvas só neste aparelho (a página não conseguiu acessar os dados compartilhados).",erro:"Não deu para carregar os dados compartilhados. Recarregue a página para tentar de novo."}[m]}
+const LS={favs:()=>[...favs],done:()=>[...done],agenda:()=>[...agenda],custom:()=>[...custom]};
+function saveLocal(){try{Object.keys(LS).forEach(k=>localStorage.setItem("ba27."+k,JSON.stringify(LS[k]())))}catch(e){}}
+function loadLocal(){try{const g=k=>JSON.parse(localStorage.getItem("ba27."+k)||"[]");favs=new Set(g("favs"));done=new Map(g("done"));custom=new Map(g("custom").filter(x=>cleanPlace(x[1])).map(x=>[x[0],cleanPlace(x[1])]));agenda=new Map(g("agenda"))}catch(e){}}
+function cleanPlace(x){
+  if(!x||typeof x.n!=="string"||!x.n.trim())return null;
+  const num=v=>typeof v==="number"&&isFinite(v)?v:null,who=PEOPLE.find(p=>p.id===x.by);
+  const lat=num(x.lat),lng=num(x.lng),ok=lat!=null&&lng!=null&&lat<-34.3&&lat>-34.9&&lng<-58.1&&lng>-58.7;
+  return{n:x.n.trim().slice(0,60),b:typeof x.b==="string"&&x.b.trim()?x.b.trim().slice(0,40):"Buenos Aires",c:CAT[x.c]?x.c:"marco",end:typeof x.end==="string"?x.end.slice(0,80):"",lat:ok?lat:null,lng:ok?lng:null,d:Math.min(480,Math.max(15,num(x.d)||60)),custom:true,by:who?who.id:"",h:"Horário não informado. Confiram antes de ir.",tip:"Adicionado por "+(who?who.n:"alguém do grupo")+"."+(ok?"":" Sem localização no mapa.")};
+}
+const validId=id=>typeof id==="string"&&/^[a-z0-9]{1,24}$/.test(id);
+async function initData(){
+  try{db=window.claude&&window.claude.use?await window.claude.use("db"):null}catch(e){db=null}
+  if(!db){loadLocal();setMode("local");render();return}
+  const timer=setTimeout(()=>{if(mode==="carregando")setMode("erro")},10000);
+  try{
+    db.collection("marcas").onSnapshot(s=>{clearTimeout(timer);const f=new Set();s.docs.forEach(d=>{const x=d.data()||{};if(PEOPLE.some(p=>p.id===x.who)&&validId(x.place))f.add(x.who+"_"+x.place)});favs=f;setMode("ok");render()},()=>{clearTimeout(timer);setMode("erro")});
+    db.collection("visitas").onSnapshot(s=>{const m=new Map();s.docs.forEach(d=>{const x=d.data()||{};if(validId(x.place))m.set(x.place,PEOPLE.some(p=>p.id===x.by)?x.by:"")});done=m;render()},()=>{});
+    db.collection("lugares").onSnapshot(s=>{const m=new Map();s.docs.forEach(d=>{const x=d.data()||{},c=cleanPlace(x);if(c&&validId(x.id)&&!P[x.id])m.set(x.id,c)});custom=m;render()},()=>{});
+    db.collection("agenda").onSnapshot(s=>{const m=new Map();s.docs.forEach(d=>{const x=d.data()||{};if(validId(x.place)&&typeof x.day==="string"&&typeof x.ord==="number"&&isFinite(x.ord))m.set(x.place,{day:x.day,ord:x.ord})});agenda=m;render()},()=>{});
+  }catch(e){clearTimeout(timer);setMode("erro")}
+}
+const NOSAVE="Não salvou. Para mudar o roteiro, sua conta precisa de permissão para interagir com a página.";
+function needMe(){if(state.me)return true;closeSheet();toast("Escolha quem é você no topo da página.");$("#who").scrollIntoView({block:"center",behavior:"smooth"});return false}
+async function toggleFav(pid){
+  if(!needMe())return;const id=state.me+"_"+pid,on=!favs.has(id);
+  on?favs.add(id):favs.delete(id);render();
+  if(!db){saveLocal();return}
+  try{const ref=db.doc("marcas/"+id);on?await ref.set({who:state.me,place:pid}):await ref.delete()}
+  catch(e){on?favs.delete(id):favs.add(id);render();toast(NOSAVE)}
+}
+async function toggleDone(pid){
+  if(!needMe())return;const on=!done.has(pid),old=done.get(pid);
+  on?done.set(pid,state.me):done.delete(pid);render();
+  if(!db){saveLocal();return}
+  try{const ref=db.doc("visitas/"+pid);on?await ref.set({place:pid,by:state.me}):await ref.delete()}
+  catch(e){on?done.delete(pid):done.set(pid,old);render();toast(NOSAVE)}
+}
+async function setPos(pid,day,ord){
+  const old=agenda.get(pid);agenda.set(pid,{day,ord});render();
+  if(!db){saveLocal();return true}
+  try{await db.doc("agenda/"+pid).set({place:pid,day,ord,by:state.me||""});return true}
+  catch(e){old?agenda.set(pid,old):agenda.delete(pid);render();toast(NOSAVE);return false}
+}
+function moveStep(pid,dir){
+  if(!needMe())return;const w=whereIs(pid);if(!w)return;const L=PLAN[w.d.k],i=w.i,j=i+dir;if(j<0||j>=L.length)return;
+  const o=dir<0?((j>0?L[j-1].ord:L[j].ord-10)+L[j].ord)/2:(L[j].ord+(j<L.length-1?L[j+1].ord:L[j].ord+10))/2;
+  setPos(pid,w.d.k,o);
+}
+function moveDay(pid,k){
+  if(!needMe())return;const L=PLAN[k]||[];const o=L.length?L[L.length-1].ord+10:10;
+  setPos(pid,k,o);if(DAYK[k]){const d=DAYK[k];if(closedOn(pid,d))toast(place(pid).n+" não abre em "+dlabel(d)+". Veja o funcionamento antes de manter.")}
+}
+async function addPlace(data,day){
+  if(!needMe())return;const id="x"+Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36);
+  const raw=Object.assign({id,by:state.me},data),c=cleanPlace(raw);if(!c)return;
+  custom.set(id,c);const L=PLAN[day]||[],ord=L.length?L[L.length-1].ord+10:10;agenda.set(id,{day,ord});render();
+  if(!db){saveLocal();return}
+  try{await db.doc("lugares/"+id).set({id,n:c.n,b:c.b,c:c.c,end:c.end,lat:c.lat,lng:c.lng,d:c.d,by:c.by});await db.doc("agenda/"+id).set({place:id,day,ord,by:state.me})}
+  catch(e){custom.delete(id);agenda.delete(id);render();toast(NOSAVE)}
+}
+async function delPlace(id){
+  if(!needMe()||!custom.has(id))return;const c=custom.get(id),a=agenda.get(id);custom.delete(id);agenda.delete(id);closeSheet();render();
+  if(!db){saveLocal();return}
+  try{await db.doc("lugares/"+id).delete();await db.doc("agenda/"+id).delete()}catch(e){custom.set(id,c);a&&agenda.set(id,a);render();toast(NOSAVE)}
+}
+async function resetPlan(){
+  if(!needMe())return;const old=new Map(agenda),ids=[...agenda.keys()].filter(id=>P[id]);ids.forEach(id=>agenda.delete(id));render();
+  if(!db){saveLocal();return}
+  try{for(const id of ids)await db.doc("agenda/"+id).delete()}catch(e){agenda=old;render();toast(NOSAVE)}
+}
+const fans=pid=>PEOPLE.filter(p=>favs.has(p.id+"_"+pid));
+function marks(pid){
+  const mine=state.me&&favs.has(state.me+"_"+pid),f=fans(pid),n=esc(place(pid).n);
+  return `<span class="fans">${f.map(p=>av(p,1)).join("")}</span>
+  <button class="icb${mine?" on":""}" data-act="fav" data-p="${pid}" aria-pressed="${!!mine}" aria-label="Quero muito ir: ${n}">${svg(HEART)}</button>
+  <button class="icb done${done.has(pid)?" on":""}" data-act="done" data-p="${pid}" aria-pressed="${done.has(pid)}" aria-label="Já visitamos: ${n}">${svg(CHECK)}</button>
+  <button class="mv" data-act="move" data-p="${pid}" aria-label="Mover ${n}">Mover</button>`;
+}
+
+/* ---------- peças ---------- */
+function altItem(a){return `<li><strong>${esc(a.n)}</strong>${a.sg?' <span class="pill sg">sem glúten</span>':""}<small>${FK[a.k]||(a.k==="loja"?"Loja":"Passeio")} · ${esc(a.b)}${a.end?" · "+esc(a.end):""}</small>${esc(a.o)} <a href="${gmaps(a)}" target="_blank" rel="noopener">Mapa</a></li>`}
+function altHtml(id){const L=altsFor(id);if(!L.length)return "";
+  return `<details class="alt" data-alt="${id}"${openAlt.has(id)?" open":""}><summary>Opções para trocar (${L.length})</summary><ul>${L.map(altItem).join("")}</ul></details>`}
+function legHtml(l){return `<div class="leg"><span class="m ${l.m}">${MODE[l.m]}</span><b>${l.min?l.min+" min":"?"}</b><span>${esc(l.x)}</span></div>`}
+function card(pid){
+  const p=place(pid),w=whereIs(pid),cor=w?w.d.cor:"#a08fb5",S=w?sched(w.d):null,s=S?S.stops[w.i]:null;
+  const when=w?`${dlabel(w.d)} · ${fmt(s.t)} · ${dur(s.d)}`:"Fora do roteiro";
+  return `<article class="pc">
+  <div class="art" style="background:linear-gradient(135deg,${cor},${cor}cc 60%,#b79be0)">${svg(ICON[p.c])}<span>${esc(p.b)}</span><span>${CAT[p.c]}</span></div>
+  <div class="bd">
+    <h3>${w?`<span class="num" style="background:${cor};vertical-align:3px;margin-right:6px">${w.i+1}</span>`:""}${esc(p.n)}</h3>
+    <div class="meta"><span>${esc(when)}</span>${p.end?`<span>${esc(p.end)}</span>`:""}${w?status(pid,w.d,s):""}${done.has(pid)?'<span class="pill ok">Visitado</span>':""}</div>
+    <p>${esc(p.tip)}</p>
+    <div class="hrs"><strong>Funcionamento:</strong> ${esc(p.h)}</div>
+    <div class="ft"><span class="lk"><a href="${gmaps(p)}" target="_blank" rel="noopener">Google Maps</a><a href="${fotos(p)}" target="_blank" rel="noopener">Ver fotos</a></span><span class="fans">${marks(pid)}</span></div>
+  </div></article>`;
+}
+function daySummary(d,S){
+  if(!S.stops.length)return "Sem paradas marcadas";
+  const legs=[...S.stops.map(s=>s.leg),S.volta],tot=legs.reduce((a,l)=>a+l.min,0),sub=legs.filter(l=>l.m==="subte").length,tx=legs.filter(l=>l.m==="taxi").length;
+  const bits=[S.stops.length+(S.stops.length>1?" paradas":" parada"),dur(tot)+" de deslocamento"];
+  if(sub)bits.push(sub+(sub>1?" trechos":" trecho")+" de metrô");const bu=legs.filter(l=>l.m==="bus").length;if(bu)bits.push(bu+" de ônibus");if(tx)bits.push(tx+" de táxi");
+  return bits.join(" · ");
+}
+
+/* ---------- mapa esquemático ---------- */
+function fit(b,r){const kx=Math.cos(34.6*Math.PI/180);let w=(b.e-b.w)*kx,h=b.n-b.s;const cx=(b.e+b.w)/2,cy=(b.n+b.s)/2;
+  if(h/w<r)h=w*r;else w=h/r;return{s:cy-h/2,n:cy+h/2,w:cx-w/2/kx,e:cx+w/2/kx}}
+function boundsOf(pts){let s=90,n=-90,w=180,e=-180;pts.forEach(p=>{s=Math.min(s,p.lat);n=Math.max(n,p.lat);w=Math.min(w,p.lng);e=Math.max(e,p.lng)});
+  const ph=Math.max((n-s)*.16,.006),pw=Math.max((e-w)*.2,.009);return{s:s-ph,n:n+ph,w:w-pw,e:e+pw}}
+const KX=Math.cos(34.6*Math.PI/180),MW=600;
+const ROADS=[
+{n:"Av. 9 de Julio",w:7,p:[[-34.5915,-58.3823],[-34.6037,-58.3816],[-34.6280,-58.3810]]},
+{n:"Av. del Libertador",w:5,p:[[-34.5920,-58.3760],[-34.5880,-58.3850],[-34.5840,-58.3935],[-34.5790,-58.4050],[-34.5735,-58.4180],[-34.5650,-58.4330],[-34.5560,-58.4480]]},
+{n:"Av. Santa Fe",w:5,p:[[-34.5955,-58.3760],[-34.5957,-58.3930],[-34.5947,-58.4024],[-34.5885,-58.4112],[-34.5811,-58.4212],[-34.5753,-58.4347]]},
+{n:"Av. Cabildo",w:5,p:[[-34.5753,-58.4347],[-34.5700,-58.4445],[-34.5623,-58.4565],[-34.5555,-58.4622]]},
+{n:"Av. Córdoba",w:4,p:[[-34.5987,-58.3705],[-34.5993,-58.3977],[-34.5985,-58.4035],[-34.5990,-58.4100],[-34.5950,-58.4260],[-34.5890,-58.4440]]},
+{n:"Av. Corrientes",w:5,p:[[-34.6030,-58.3700],[-34.6037,-58.3807],[-34.6044,-58.3925],[-34.6046,-58.4054],[-34.6031,-58.4210],[-34.6021,-58.4310],[-34.5990,-58.4395],[-34.5913,-58.4476]]},
+{n:"Av. de Mayo",w:4,p:[[-34.6083,-58.3722],[-34.6092,-58.3927]]},
+{n:"Av. Rivadavia",w:5,p:[[-34.6092,-58.3927],[-34.6098,-58.4068],[-34.6107,-58.4152],[-34.6150,-58.4300]]},
+{n:"Av. Figueroa Alcorta",w:4,p:[[-34.5835,-58.3915],[-34.5772,-58.4030],[-34.5700,-58.4150],[-34.5600,-58.4330]]},
+{n:"Av. Las Heras",w:4,p:[[-34.5905,-58.3900],[-34.5874,-58.3970],[-34.5830,-58.4100],[-34.5811,-58.4205]]},
+{n:"Av. Pueyrredón",w:4,p:[[-34.6098,-58.4068],[-34.6046,-58.4054],[-34.5985,-58.4035],[-34.5947,-58.4024],[-34.5874,-58.3970],[-34.5835,-58.3925]]},
+{n:"Av. Callao",w:4,p:[[-34.6092,-58.3927],[-34.5995,-58.3925],[-34.5900,-58.3900],[-34.5875,-58.3870]]},
+{n:"Av. Scalabrini Ortiz",w:4,p:[[-34.6010,-58.4330],[-34.5935,-58.4250],[-34.5851,-58.4156],[-34.5800,-58.4100]]},
+{n:"Av. Juan B. Justo",w:4,p:[[-34.5781,-58.4257],[-34.5850,-58.4370],[-34.5950,-58.4440],[-34.6020,-58.4500]]},
+{n:"Av. Paseo Colón",w:5,p:[[-34.5950,-58.3725],[-34.6030,-58.3700],[-34.6083,-58.3695],[-34.6200,-58.3690],[-34.6290,-58.3690],[-34.6350,-58.3640]]},
+{n:"Av. Belgrano",w:4,p:[[-34.6128,-58.3695],[-34.6128,-58.3806],[-34.6135,-58.4050]]},
+{n:"Av. Independencia",w:4,p:[[-34.6180,-58.3690],[-34.6181,-58.3802],[-34.6190,-58.4040]]},
+{n:"Av. San Juan",w:4,p:[[-34.6222,-58.3680],[-34.6221,-58.3799],[-34.6230,-58.4023],[-34.6240,-58.4150]]},
+{n:"Av. Sarmiento",w:4,p:[[-34.5811,-58.4212],[-34.5740,-58.4140],[-34.5690,-58.4090]]}
+];
+const PARKS=[
+[[-34.5800,-58.4200],[-34.5740,-58.4120],[-34.5660,-58.4060],[-34.5620,-58.4180],[-34.5680,-58.4300],[-34.5750,-58.4260]],
+[[-34.5990,-58.3600],[-34.6000,-58.3470],[-34.6200,-58.3440],[-34.6190,-58.3590]],
+[[-34.5945,-58.3770],[-34.5945,-58.3745],[-34.5965,-58.3745],[-34.5965,-58.3770]],
+[[-34.6255,-58.3712],[-34.6255,-58.3680],[-34.6285,-58.3680],[-34.6285,-58.3712]],
+[[-34.5800,-58.4215],[-34.5780,-58.4180],[-34.5815,-58.4150],[-34.5840,-58.4190]],
+[[-34.5865,-58.3945],[-34.5855,-58.3915],[-34.5885,-58.3905],[-34.5890,-58.3935]]
+];
+const PARKN=[["Bosques de Palermo",-34.5705,-58.4175],["Reserva Ecológica",-34.6095,-58.3525]];
+const DOCKS=[[-34.5995,-58.3672],[-34.5995,-58.3655],[-34.6205,-58.3632],[-34.6205,-58.3650]];
+const BB=fit(CITY,.86),SC0=MW/((BB.e-BB.w)*KX),MH=Math.round((BB.n-BB.s)*SC0);
+const bx=g=>(g-BB.w)*KX*SC0,by=t=>(BB.n-t)*SC0;
+function world(X,Y,nss){
+  const ve=nss?' vector-effect="non-scaling-stroke"':"",pl=a=>a.map(c=>X(c[1]).toFixed(1)+","+Y(c[0]).toFixed(1)).join(" "),ln='fill="none" stroke-linecap="round" stroke-linejoin="round"'+ve;
+  let o=`<polygon fill="var(--m-water)" points="${pl(COAST)} ${X(-58.25).toFixed(1)},${Y(-34.66).toFixed(1)} ${X(-58.25).toFixed(1)},${Y(-34.53).toFixed(1)}"/>`;
+  PARKS.forEach(p=>o+=`<polygon fill="var(--m-park)" points="${pl(p)}"/>`);
+  o+=`<polygon fill="var(--m-water)" points="${pl(DOCKS)}"/>`;
+  ROADS.forEach(r=>o+=`<polyline ${ln} stroke="var(--m-case)" stroke-width="${r.w+2}" points="${pl(r.p)}"/>`);
+  ROADS.forEach(r=>o+=`<polyline ${ln} stroke="var(--m-${r.w>4?"ave":"road"})" stroke-width="${r.w}" points="${pl(r.p)}"/>`);
+  SUBTE.forEach(l=>o+=`<polyline ${ln} stroke="${l.c}" stroke-width="3" opacity=".9" points="${l.pts.map(p=>X(p[2]).toFixed(1)+","+Y(p[1]).toFixed(1)).join(" ")}"/>`);
+  return o;
+}
+const DROP="M0 0C-9-13-11-18-11-22a11 11 0 1 1 22 0c0 4-2 9-11 22z";
+// camada de cima: rótulos, estações, casa e pinos, sempre em tamanho de tela
+function over(X,Y,kk,pins,opt){
+  const W=opt.W||MW,H=opt.H||MH,inb=(x,y)=>x>-20&&x<W+20&&y>-20&&y<H+40;let o="";
+  if(opt.route&&pins.length){const r=[CASA,...pins,CASA];o+=`<polyline fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="5 6" opacity=".75" points="${r.map(p=>X(p.lng).toFixed(1)+","+Y(p.lat).toFixed(1)).join(" ")}"/>`}
+  if(kk<3.2)HOODS.forEach(h=>{o+=`<text class="hood halo" x="${X(h[2]).toFixed(1)}" y="${Y(h[1]).toFixed(1)}" text-anchor="middle">${h[0]}</text>`});
+  o+=`<text class="halo" x="${Math.min(W-60,Math.max(60,X(-58.345))).toFixed(1)}" y="${Math.min(H-14,Math.max(20,Y(-34.585))).toFixed(1)}" text-anchor="middle" font-size="11" font-style="italic" style="fill:var(--m-wtx);stroke:var(--m-water)">Río de la Plata</text>`;
+  if(kk>=1.7){ROADS.forEach(r=>{const m=r.p[Math.floor(r.p.length/2)],x=X(m[1]),y=Y(m[0]);if(inb(x,y))o+=`<text class="halo" x="${x.toFixed(1)}" y="${(y-5).toFixed(1)}" font-size="9.5" text-anchor="middle" style="fill:var(--m-txt)">${r.n}</text>`});
+    PARKN.forEach(p=>{o+=`<text class="halo" x="${X(p[2]).toFixed(1)}" y="${Y(p[1]).toFixed(1)}" font-size="10" text-anchor="middle" style="fill:var(--m-ptx);stroke:var(--m-park)">${p[0]}</text>`})}
+  SUBTE.forEach(l=>l.pts.forEach(p=>{const x=X(p[2]),y=Y(p[1]);if(!inb(x,y))return;o+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${kk>=2?3.4:2.4}" fill="#fff" stroke="${l.c}" stroke-width="1.5"/>`;
+    if(kk>=2.6)o+=`<text class="halo" x="${x.toFixed(1)}" y="${(y+14).toFixed(1)}" font-size="9.5" font-weight="700" text-anchor="middle" style="fill:${l.c}">${esc(p[0])}</text>`}));
+  const hx=X(CASA.lng),hy=Y(CASA.lat);
+  o+=`<g transform="translate(${hx.toFixed(1)},${hy.toFixed(1)})"><path d="${DROP}" fill="#3a2440" stroke="#fff" stroke-width="1.5"/><path d="M-5-21l5-5 5 5M-3.5-21.5v4.5h7v-4.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><text class="halo" x="0" y="13" font-size="11" font-weight="700" text-anchor="middle">Casa</text></g>`;
+  const lab=opt.labels||kk>=2.2;
+  pins.slice().sort((a,b)=>b.lat-a.lat).forEach(p=>{const x=X(p.lng),y=Y(p.lat),sel=opt.sel===p.id;
+    o+=`<g ${opt.geo?"":`class="pin" data-act="pin" data-p="${p.id}" tabindex="0" role="button"`} aria-label="${esc(p.n)}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})${sel?" scale(1.3)":""}"><path d="${DROP}" fill="${p.cor}" stroke="${sel?"var(--ink)":"#fff"}" stroke-width="1.5"/><text x="0" y="-18" font-size="11.5" font-weight="700" text-anchor="middle" style="fill:#fff">${p.num}</text>`;
+    if(lab||sel){const left=x>W*.6;o+=`<text class="halo" x="${left?-14:14}" y="-18" font-size="11.5" font-weight="700" text-anchor="${left?"end":"start"}">${esc(p.n)}</text>`}
+    o+=`</g>`});
+  return o;
+}
+function mapSvg(pins,opt){
+  opt=opt||{};const W=MW,b=fit(opt.b||boundsOf(pins.concat([CASA])),.86),sc=W/((b.e-b.w)*KX),H=Math.round((b.n-b.s)*sc);
+  if(opt.geo)GEO={b,kx:KX,sc,W,H};
+  const X=g=>(g-b.w)*KX*sc,Y=t=>(b.n-t)*sc;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opt.label||"Mapa")}"${opt.geo?' data-act="pickmap" style="cursor:crosshair"':""}>`+world(X,Y,false)+over(X,Y,sc/SC0,pins,Object.assign({W,H},opt))+`</svg>`;
+}
+/* mapa geral com zoom e arraste */
+let GP={pins:[],opt:{}},drag={pts:new Map(),moved:0,d0:0},skipClick=false;
+function clampView(){const v=state.mv;v.k=Math.min(16,Math.max(1,v.k));v.tx=Math.min(0,Math.max(MW-MW*v.k,v.tx));v.ty=Math.min(0,Math.max(MH-MH*v.k,v.ty))}
+function applyView(){const w=$("#gworld"),g=$("#gover");if(!w||!g)return;clampView();const v=state.mv;
+  w.setAttribute("transform",`translate(${v.tx.toFixed(1)},${v.ty.toFixed(1)}) scale(${v.k.toFixed(4)})`);
+  g.innerHTML=over(x=>bx(x)*v.k+v.tx,y=>by(y)*v.k+v.ty,v.k,GP.pins,GP.opt)}
+function zoomAt(px,py,f){const v=state.mv,k2=Math.min(16,Math.max(1,v.k*f));v.tx=px-(px-v.tx)*k2/v.k;v.ty=py-(py-v.ty)*k2/v.k;v.k=k2;state.zoom=null;applyView()}
+function viewTo(b){b=fit(b,.86);const x0=bx(b.w),x1=bx(b.e),k=MW/(x1-x0);state.mv={k,tx:-x0*k,ty:-by(b.n)*k};clampView()}
+function svgPt(el,e){const r=el.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width*MW,y:(e.clientY-r.top)/r.height*MH,s:MW/r.width}}
+function gmapHtml(pins,opt){GP={pins,opt};
+  return `<div class="map gmap"><svg id="gsvg" viewBox="0 0 ${MW} ${MH}" role="img" aria-label="Mapa geral dos destinos. Arraste para mover, use os botões para aproximar."><g id="gworld">${world(bx,by,true)}</g><g id="gover"></g></svg><div class="zb"><button data-act="zin" aria-label="Aproximar">+</button><button data-act="zout" aria-label="Afastar">−</button></div></div>`}
+document.addEventListener("pointerdown",e=>{const s=e.target.closest&&e.target.closest("#gsvg");if(!s)return;drag.pts.set(e.pointerId,{x:e.clientX,y:e.clientY});if(drag.pts.size===1)drag.moved=0;drag.d0=0});
+document.addEventListener("pointermove",e=>{const p=drag.pts.get(e.pointerId),s=$("#gsvg");if(!p||!s||!s.getBoundingClientRect)return;const sc=MW/s.getBoundingClientRect().width;
+  if(drag.pts.size===1){const dx=e.clientX-p.x,dy=e.clientY-p.y;drag.moved+=Math.abs(dx)+Math.abs(dy);if(drag.moved>4){state.mv.tx+=dx*sc;state.mv.ty+=dy*sc;state.zoom=null;applyView()}p.x=e.clientX;p.y=e.clientY}
+  else{p.x=e.clientX;p.y=e.clientY;const[a,b]=[...drag.pts.values()],d=Math.hypot(a.x-b.x,a.y-b.y),m=svgPt(s,{clientX:(a.x+b.x)/2,clientY:(a.y+b.y)/2});if(drag.d0)zoomAt(m.x,m.y,d/drag.d0);drag.d0=d;drag.moved=99}});
+const endDrag=e=>{if(!drag.pts.has(e.pointerId))return;drag.pts.delete(e.pointerId);drag.d0=0;if(drag.moved>6){skipClick=true;setTimeout(()=>skipClick=false,60)}};
+document.addEventListener("pointerup",endDrag);document.addEventListener("pointercancel",endDrag);
+document.addEventListener("wheel",e=>{const s=e.target.closest&&e.target.closest("#gsvg");if(!s)return;e.preventDefault();const m=svgPt(s,e);zoomAt(m.x,m.y,Math.exp(-e.deltaY*.0018))},{passive:false});
+document.addEventListener("dblclick",e=>{const s=e.target.closest&&e.target.closest("#gsvg");if(!s)return;const m=svgPt(s,e);zoomAt(m.x,m.y,1.8)});
+const pinsOf=d=>seqOf(d.k).map((id,i)=>({id,n:place(id).n,lat:place(id).lat,lng:place(id).lng,cor:d.cor,num:i+1})).filter(p=>p.lat!=null);
+const LINES=`<div class="lines">${SUBTE.map(l=>`<span><i style="background:${l.c}"></i>Linha ${l.id}</span>`).join("")}<span>Casa fica a 2 quadras de Pueyrredón (D) e Santa Fe (H)</span></div>`;
+
+/* ---------- telas ---------- */
+function viewRoteiro(){
+  const d=DAYK[state.day]||DAYS[0],S=sched(d);
+  let o=`<div class="days" role="tablist" aria-label="Dias da viagem">${DAYS.map(x=>`<button role="tab" data-act="day" data-k="${x.k}" aria-selected="${x.k===d.k}" aria-label="${x.dow} ${x.num} de ${x.mes}"><small>${x.dow}</small><strong>${x.num}</strong><em style="background:${PLAN[x.k].length?x.cor:"transparent"}"></em></button>`).join("")}</div>`;
+  o+=`<div class="dh"><div><h2>${esc(d.t)}</h2><p>${esc(daySummary(d,S))}</p></div>`;
+  if(S.stops.length)o+=`<div class="views" role="group" aria-label="Formato">${[["lista","Lista"],["cards","Cartões"],["hora","Horário"],["mapa","Mapa"]].map(v=>`<button data-act="view" data-v="${v[0]}" aria-pressed="${state.view===v[0]}">${v[1]}</button>`).join("")}</div>`;
+  o+=`</div><div id="dia">`;
+  if(d.aviso)o+=`<p class="note">${esc(d.aviso)}</p>`;
+  if(d.info&&seqOf(d.k).length)o+=`<p class="note plain">${esc(d.info)}</p>`;
+  if(S.auto&&S.stops.length)o+=`<p class="note plain">Este dia foi alterado por vocês. Horários e trajetos abaixo são estimativas automáticas, sem pausa para almoço.</p>`;
+  const closed=S.stops.filter(s=>closedOn(s.p,d));
+  if(closed.length)o+=`<p class="note">Fechado em ${dlabel(d)}: ${esc(closed.map(s=>place(s.p).n).join(", "))}. Mova para outro dia.</p>`;
+  if(!S.stops.length)return o+`<p class="note plain">${esc(S.auto?"Vocês esvaziaram este dia.":d.nota)}</p></div><button class="add" data-act="add">Adicionar lugar neste dia</button>`;
+  const homeA=`<div class="home"><span class="t">${S.sai}</span><span>${d.ini&&!S.auto?esc(d.ini):"Saída de <strong>casa</strong>"}</span></div>`,homeB=`<div class="home"><span class="t">${S.fim}</span><span>De volta em <strong>casa</strong></span></div>`;
+  if(state.view==="lista"){
+    o+=`<div class="stack">${homeA}`+S.stops.map((s,i)=>{const p=place(s.p);return legHtml(s.leg)+`<div class="row"><span class="t">${fmt(s.t)}</span><span class="num" style="background:${d.cor}">${i+1}</span><span class="n"><strong>${esc(p.n)}</strong><small>${esc(p.b)} · ${dur(s.d)}${closedOn(s.p,d)?" · fechado neste dia":p.st==="cf"||p.custom?" · confirmar horário":""}</small></span>${marks(s.p)}</div>`+altHtml(s.p)}).join("")+legHtml(S.volta)+homeB+`</div>`;
+  }else if(state.view==="cards"){
+    o+=`<div class="stack">${homeA}`+S.stops.map(s=>legHtml(s.leg)+card(s.p)+altHtml(s.p)).join("")+legHtml(S.volta)+homeB+`</div>`;
+  }else if(state.view==="hora"){
+    const t0=tm(S.sai),last=S.stops[S.stops.length-1],end=last.t+last.d,fim=end+S.volta.min,h0=Math.floor(t0/60)*60,h1=Math.ceil(fim/60)*60,px=1.25;
+    o+=`<div class="tl" style="height:${(h1-h0)*px+8}px">`;
+    for(let h=h0;h<=h1;h+=60)o+=`<span class="hr" style="top:${(h-h0)*px}px">${fmt(h)}</span><span class="gl" style="top:${(h-h0)*px}px"></span>`;
+    S.stops.forEach((s,i)=>{const ls=s.t-s.leg.min;
+      o+=`<div class="lg" style="top:${(ls-h0)*px}px;height:${Math.max(s.leg.min*px,15)}px">${MODE[s.leg.m]} ${s.leg.min} min</div>`;
+      o+=`<div class="bk" style="top:${(s.t-h0)*px}px;height:${Math.max(s.d*px-2,34)}px;background:${d.cor}"><b>${i+1}. ${esc(place(s.p).n)}</b><small>${fmt(s.t)} a ${fmt(s.t+s.d)}</small></div>`});
+    o+=`<div class="lg" style="top:${(end-h0)*px}px;height:${Math.max(S.volta.min*px,15)}px">${MODE[S.volta.m]} ${S.volta.min} min até casa</div></div>`;
+  }else{
+    o+=`<div class="map">${mapSvg(pinsOf(d),{route:true,labels:true,sel:state.sel,label:"Mapa do dia "+d.num})}</div>${LINES}<p class="cap">A linha tracejada segue a ordem do dia, saindo de casa e voltando. Toque num pino para ver o lugar.</p>`;
+    if(state.sel&&seqOf(d.k).includes(state.sel))o+=`<div style="margin-top:12px">${card(state.sel)}</div>`;
+  }
+  o+=`</div><button class="add" data-act="add">Adicionar lugar neste dia</button><a class="btn" href="${rota(seqOf(d.k))}" target="_blank" rel="noopener">Abrir a rota do dia no Google Maps</a>`;
+  return o;
+}
+function viewMapa(){
+  const act=DAYS.filter(d=>PLAN[d.k].length);let pins=[];act.forEach(d=>pins=pins.concat(pinsOf(d)));
+  const one=state.mapDay!=="todos"&&act.find(d=>d.k===state.mapDay);
+  let o=`<div class="chips" role="group" aria-label="Filtrar por dia"><button data-act="mday" data-k="todos" aria-pressed="${!one}">Todos os dias</button>${act.map(d=>`<button data-act="mday" data-k="${d.k}" aria-pressed="${one===d}"><i style="background:${d.cor}"></i>${d.dow} ${d.num}</button>`).join("")}</div>`;
+  o+=`<div class="chips" role="group" aria-label="Aproximar"><button data-act="zoom" data-z="tudo" aria-pressed="${state.zoom==="tudo"}">Cidade toda</button><button data-act="zoom" data-z="centro" aria-pressed="${state.zoom==="centro"}">Aproximar no Centro</button><button data-act="zoom" data-z="palermo" aria-pressed="${state.zoom==="palermo"}">Aproximar em Palermo</button></div>`;
+  o+=gmapHtml(one?pinsOf(one):pins,{route:!!one,labels:!!one,sel:state.sel})+LINES;
+  o+=`<p class="cap">${one?esc(one.t)+": "+esc(daySummary(one,sched(one)))+".":pins.length+" lugares em "+act.length+" dias, cada cor é um dia. Os números são a ordem dentro do dia. Arraste para mover, use pinça, a roda do mouse ou os botões para aproximar; toque num pino para ver o lugar."}</p>`;
+  if(state.sel&&place(state.sel))o+=`<div style="margin-top:12px">${card(state.sel)}</div>`;
+  return o;
+}
+function rowL(pid){const p=place(pid),w=whereIs(pid);return `<div class="row"><span class="num" style="background:${w?w.d.cor:"#a08fb5"}">${w?w.i+1:"–"}</span><span class="n"><strong>${esc(p.n)}</strong><small>${w?dlabel(w.d)+" · "+fmt(sched(w.d).stops[w.i].t):"fora do roteiro"} · ${esc(p.b)}</small></span>${marks(pid)}</div>`}
+function viewLugares(){
+  const inPlan=[];DAYS.forEach(d=>seqOf(d.k).forEach(id=>inPlan.push(id)));const fora=seqOf("fora"),ids=inPlan.concat(fora);
+  const mine=state.me?ids.filter(i=>favs.has(state.me+"_"+i)):[];
+  const top=ids.filter(i=>fans(i).length).sort((a,b)=>fans(b).length-fans(a).length);
+  const cf=inPlan.filter(i=>{const p=place(i);return p.st==="cf"||p.custom||closedOn(i,whereIs(i).d)});
+  const changed=[...agenda.keys()].some(id=>P[id]);
+  let o=`<p class="note plain">${top.length?`<strong>${top.length}</strong> lugares já têm coração. ${state.me?`Você marcou <strong>${mine.length}</strong>.`:""}`:"Ninguém marcou coração ainda. O coração diz “quero muito ir”; o visto diz “já fomos”."} Visitados: <strong>${ids.filter(i=>done.has(i)).length}</strong> de ${ids.length}.</p>`;
+  o+=`<button class="add" data-act="add" style="margin:0 0 4px">Adicionar um lugar novo</button>`;
+  if(fora.length)o+=`<h3 class="sect">Fora do roteiro (${fora.length})</h3><div class="gap8">${fora.map(rowL).join("")}</div>`;
+  if(top.length)o+=`<h3 class="sect">Mais queridos do grupo</h3><div class="gap8">${top.slice(0,6).map(rowL).join("")}</div>`;
+  if(cf.length)o+=`<h3 class="sect">Para confirmar, reservar ou remarcar (${cf.length})</h3><div class="gap8">${cf.map(rowL).join("")}</div>`;
+  o+=`<h3 class="sect">Todos, na ordem do roteiro</h3><div class="gap12" id="todos">${inPlan.map(card).join("")}</div>`;
+  if(changed)o+=`<button class="add" data-act="reset" style="border-color:var(--warn);color:var(--warn)">${resetArmed?"Toque de novo para confirmar: voltar ao roteiro sugerido":"Voltar ao roteiro sugerido (desfaz as mudanças de dia e ordem)"}</button>`;
+  return o;
+}
+
+function viewComer(){
+  const f=state.food,okK=k=>f==="todos"||(f==="sg"?false:k===f),okP=id=>f==="todos"||(f==="sg"?SGP.has(id):FT[id]===f),okA=a=>!!FK[a.k]&&(f==="todos"||(f==="sg"?!!a.sg:a.k===f));
+  let o=`<p class="note plain">Tudo o que é de comer e beber, na ordem do roteiro. As linhas cheias já estão num dia; as tracejadas são opções para trocar pela parada logo acima.</p>`;
+  o+=`<div class="chips" role="group" aria-label="Filtrar">${[["todos","Todos"],["sg","Sem glúten"]].concat(Object.keys(FK).map(k=>[k,FK[k]])).map(c=>`<button data-act="food" data-f="${c[0]}" aria-pressed="${f===c[0]}">${c[1]}</button>`).join("")}</div>`;
+  let any=false;
+  DAYS.forEach(d=>{const S=sched(d),seen=new Set();let h="";
+    S.stops.forEach(s=>{const p=place(s.p),isF=!!FT[s.p]||p.c==="comida";
+      if(isF&&okP(s.p))h+=`<div class="frow"><span class="t">${fmt(s.t)}</span><span class="n"><strong>${esc(p.n)}</strong>${SGP.has(s.p)?'<span class="pill sg">sem glúten</span>':""}<span class="pill in">no roteiro</span><small>${FT[s.p]?FK[FT[s.p]]+" · ":""}${esc(p.b)}${p.end?" · "+esc(p.end):""}</small>${esc(p.h)} <a href="${gmaps(p)}" target="_blank" rel="noopener">Mapa</a></span></div>`;
+      altsFor(s.p).forEach(a=>{if(seen.has(a.n)||!okA(a))return;seen.add(a.n);
+        h+=`<div class="frow opt"><span class="n"><strong>${esc(a.n)}</strong>${a.sg?'<span class="pill sg">sem glúten</span>':""}<small>${FK[a.k]} · ${esc(a.b)}${a.end?" · "+esc(a.end):""} · no lugar de ${esc(p.n)}</small>${esc(a.o)} <a href="${gmaps(a)}" target="_blank" rel="noopener">Mapa</a></span></div>`})});
+    if(h){any=true;o+=`<h3 class="sect"><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${d.cor};margin-right:6px"></i>${dlabel(d)} · ${esc(d.t)}</h3><div class="gap8">${h}</div>`}});
+  const solto=ALT.filter(a=>!a.f.length&&okA(a));
+  if(solto.length){any=true;o+=`<h3 class="sect">Sem dia no roteiro</h3><div class="gap8">${solto.map(a=>`<div class="frow opt" style="margin-left:0"><span class="n"><strong>${esc(a.n)}</strong>${a.sg?'<span class="pill sg">sem glúten</span>':""}<small>${FK[a.k]} · ${esc(a.b)}${a.end?" · "+esc(a.end):""}</small>${esc(a.o)} <a href="${gmaps(a)}" target="_blank" rel="noopener">Mapa</a></span></div>`).join("")}</div>`}
+  if(!any)o+=`<p class="note plain">Nada da lista entra neste filtro.</p>`;
+  return o;
+}
+
+/* ---------- painel: mover e adicionar ---------- */
+function closeSheet(){sheet=null;pick=null;$("#sheet").hidden=true;$("#sheet-in").innerHTML=""}
+function dayOpts(sel){return DAYS.map(d=>`<option value="${d.k}"${d.k===sel?" selected":""}>${dlabel(d)} · ${esc(d.t)}</option>`).join("")+`<option value="fora"${sel==="fora"?" selected":""}>Fora do roteiro</option>`}
+function renderMove(){
+  const id=sheet.id,p=place(id);if(!p){closeSheet();return}
+  const w=whereIs(id),L=w?PLAN[w.d.k]:[];
+  $("#sheet-in").innerHTML=`<div class="hd"><div><h2>${esc(p.n)}</h2><p class="hint">${w?dlabel(w.d)+", parada "+(w.i+1)+" de "+L.length:"Fora do roteiro"}${w&&closedOn(id,w.d)?" · fechado neste dia":""}</p></div><button class="x" data-act="close" aria-label="Fechar">×</button></div>
+  <label class="fld">Dia<select id="mv-dia">${dayOpts(w?w.d.k:"fora")}</select></label>
+  <div class="acts"><button data-act="up" ${!w||w.i===0?"disabled":""}>Subir na ordem</button><button data-act="down" ${!w||w.i===L.length-1?"disabled":""}>Descer na ordem</button></div>
+  <p class="hint"><strong>Funcionamento:</strong> ${esc(p.h)}</p>
+  <div class="acts">${w?'<button data-act="out">Tirar do roteiro</button>':""}${p.custom?'<button class="dng" data-act="del">Excluir este lugar</button>':""}<button class="pri" data-act="close">Pronto</button></div>`;
+}
+function pickMap(){
+  const pins=pick?[{id:"novo",n:"Aqui",lat:pick.lat,lng:pick.lng,cor:"#8e62c9",num:"+"}]:[];
+  $("#ad-map").innerHTML=mapSvg(pins,{b:ZOOM[pickZoom],geo:true,labels:true,label:"Toque para marcar a localização"});
+  $("#ad-pos").textContent=pick?"Localização marcada. Toque de novo para ajustar.":"Toque no mapa onde o lugar fica (aproximado já serve), ou cole as coordenadas acima.";
+}
+function renderAdd(v){
+  v=v||{};
+  $("#sheet-in").innerHTML=`<div class="hd"><h2>Adicionar lugar</h2><button class="x" data-act="close" aria-label="Fechar">×</button></div>
+  <label class="fld">Nome<input id="ad-nome" maxlength="60" autocomplete="off" placeholder="Ex.: Cementerio de la Recoleta" value="${esc(v.nome||"")}"></label>
+  <div class="two"><label class="fld">Bairro<input id="ad-bairro" maxlength="40" autocomplete="off" placeholder="Ex.: Recoleta" value="${esc(v.bairro||"")}"></label>
+  <label class="fld">Tipo<select id="ad-cat">${Object.keys(CAT).map(k=>`<option value="${k}"${v.cat===k?" selected":""}>${CAT[k]}</option>`).join("")}</select></label></div>
+  <div class="two"><label class="fld">Dia<select id="ad-dia">${dayOpts(v.dia||state.day)}</select></label>
+  <label class="fld">Tempo no lugar<select id="ad-dur">${[30,45,60,90,120,180,240].map(m=>`<option value="${m}"${(+v.dur||60)===m?" selected":""}>${dur(m)}</option>`).join("")}</select></label></div>
+  <label class="fld">Endereço (opcional)<input id="ad-end" maxlength="80" autocomplete="off" placeholder="Rua e número" value="${esc(v.end||"")}"></label>
+  <label class="fld">Coordenadas ou link longo do Google Maps (opcional)<input id="ad-loc" autocomplete="off" placeholder="-34.5875, -58.3930" value="${esc(v.loc||"")}"></label>
+  <div class="chips" style="margin:0"><button data-act="pz" data-z="tudo" aria-pressed="${pickZoom==="tudo"}">Cidade toda</button><button data-act="pz" data-z="centro" aria-pressed="${pickZoom==="centro"}">Centro</button><button data-act="pz" data-z="palermo" aria-pressed="${pickZoom==="palermo"}">Palermo</button></div>
+  <div class="map" id="ad-map"></div><p class="hint" id="ad-pos"></p>
+  <p class="hint">Sem localização, o lugar entra no roteiro mas fica fora do mapa e sem tempo de trajeto. A página não sabe o horário de funcionamento de lugares novos.</p>
+  <div class="acts"><button data-act="close">Cancelar</button><button class="pri" data-act="save">Adicionar</button></div>`;
+  pickMap();
+}
+function draft(){const g=i=>{const e=$("#"+i);return e?e.value:""};return{nome:g("ad-nome"),bairro:g("ad-bairro"),cat:g("ad-cat"),dia:g("ad-dia"),dur:g("ad-dur"),end:g("ad-end"),loc:g("ad-loc"),pick}}
+function openSheet(s,v){sheet=s;$("#sheet").hidden=false;s.t==="move"?renderMove():renderAdd(v)}
+
+function renderWho(){
+  $("#who").innerHTML=`<span class="lbl">Entrar como</span>`+PEOPLE.map(p=>`<button data-act="me" data-id="${p.id}" aria-pressed="${state.me===p.id}">${av(p)}${p.n}</button>`).join("");
+}
+function render(){
+  PLAN=plan();renderWho();
+  document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===state.tab));
+  const y=window.scrollY;
+  $("#main").innerHTML=state.tab==="roteiro"?viewRoteiro():state.tab==="mapa"?viewMapa():state.tab==="comer"?viewComer():viewLugares();
+  window.scrollTo(0,y);
+  if(state.tab==="mapa")applyView();
+  if(sheet&&sheet.t==="move")renderMove();
+}
+
+/* ---------- eventos ---------- */
+function act(el,ev){
+  const a=el.dataset.act;
+  if(a==="reset"){if(resetArmed){resetArmed=false;resetPlan();return}resetArmed=true;render();return}
+  resetArmed=false;
+  if(a==="me"){state.me=state.me===el.dataset.id?null:el.dataset.id;try{state.me?localStorage.setItem("ba27.me",state.me):localStorage.removeItem("ba27.me")}catch(e){}}
+  else if(a==="day"){state.day=el.dataset.k;state.sel=null}
+  else if(a==="view"){state.view=el.dataset.v;state.sel=null}
+  else if(a==="food")state.food=el.dataset.f;
+  else if(a==="mday"){state.mapDay=el.dataset.k;state.sel=null}
+  else if(a==="zoom"){state.zoom=el.dataset.z;viewTo(ZOOM[state.zoom])}
+  else if(a==="zin"){zoomAt(MW/2,MH/2,1.6);return}
+  else if(a==="zout"){zoomAt(MW/2,MH/2,1/1.6);return}
+  else if(a==="pin")state.sel=state.sel===el.dataset.p?null:el.dataset.p;
+  else if(a==="fav")return toggleFav(el.dataset.p);
+  else if(a==="done")return toggleDone(el.dataset.p);
+  else if(a==="move"){if(needMe())openSheet({t:"move",id:el.dataset.p});return}
+  else if(a==="add"){if(needMe())openSheet({t:"add"});return}
+  else if(a==="close")return closeSheet();
+  else if(a==="up")return moveStep(sheet.id,-1);
+  else if(a==="down")return moveStep(sheet.id,1);
+  else if(a==="out")return moveDay(sheet.id,"fora");
+  else if(a==="del")return delPlace(sheet.id);
+  else if(a==="pz"){pickZoom=el.dataset.z;const v=draft();renderAdd(v);return}
+  else if(a==="pickmap"){if(!GEO)return;const r=el.getBoundingClientRect(),fx=(ev.clientX-r.left)/r.width*GEO.W,fy=(ev.clientY-r.top)/r.height*GEO.H;
+    pick={lat:GEO.b.n-fy/GEO.sc,lng:GEO.b.w+fx/(GEO.kx*GEO.sc)};pickMap();return}
+  else if(a==="save"){const v=draft();if(!v.nome.trim()){toast("Dê um nome ao lugar.");$("#ad-nome").focus();return}
+    const day=v.dia;addPlace({n:v.nome,b:v.bairro,c:v.cat,end:v.end,d:+v.dur,lat:pick?pick.lat:null,lng:pick?pick.lng:null},day);
+    closeSheet();if(DAYK[day]){state.tab="roteiro";state.day=day;render()}return}
+  render();
+  if(a==="day"){const b=document.querySelector('.days [aria-selected="true"]');b&&b.scrollIntoView({inline:"center",block:"nearest"})}
+}
+document.addEventListener("click",e=>{
+  if(skipClick){skipClick=false;return}
+  if(e.target.id==="sheet"){closeSheet();return}
+  const t=e.target.closest("[data-tab]");if(t){state.tab=t.dataset.tab;state.sel=null;resetArmed=false;render();return}
+  const el=e.target.closest("[data-act]");if(el)act(el,e);
+});
+document.addEventListener("toggle",e=>{const t=e.target;if(t&&t.matches&&t.matches("details.alt")){t.open?openAlt.add(t.dataset.alt):openAlt.delete(t.dataset.alt)}},true);
+document.addEventListener("change",e=>{if(e.target.id==="mv-dia"&&sheet)moveDay(sheet.id,e.target.value)});
+document.addEventListener("input",e=>{if(e.target.id==="ad-loc"){const m=/(-3[45]\.\d{3,})[^\d-]{1,6}(-5[78]\.\d{3,})/.exec(e.target.value);if(m){pick={lat:+m[1],lng:+m[2]};pickMap()}}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&sheet)closeSheet();if((e.key==="Enter"||e.key===" ")&&e.target.matches&&e.target.matches(".pin")){e.preventDefault();act(e.target,e)}});
+addEventListener("claude:export",e=>{try{const rows=[];DAYS.forEach(d=>{const S=sched(d);S.stops.forEach(s=>{const p=place(s.p);rows.push({Dia:dlabel(d),Hora:fmt(s.t),Lugar:p.n,Bairro:p.b,"Como chegar":MODE[s.leg.m]+", "+s.leg.min+" min: "+s.leg.x,Funcionamento:p.h,"Quer ir":fans(s.p).map(x=>x.n).join(", "),Visitado:done.has(s.p)?"sim":"não"})})});e.detail.setRows("#main",rows)}catch(err){}});
+try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>({tab:state.tab,day:state.day,view:state.view,food:state.food,mapDay:state.mapDay,zoom:state.zoom,mv:state.mv,draft:sheet&&sheet.t==="add"?draft():null}))}catch(e){}
+
+render();
+initData();
+if(boot.draft&&state.me){pick=boot.draft.pick||null;openSheet({t:"add"},boot.draft)}
+</script>
+</body>
+</html>
